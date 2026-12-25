@@ -1,0 +1,1201 @@
+ProductID,ProductName,Category,Brand,ListPriceINR,SellerID,LaunchDate,IsPrivateLabel
+P00001,Premium Notebook 0,Toys,Brand_46,2001.36,S0011,2026-05-09,1
+P00002,Premium Backpack 1,Sports,Brand_19,401.22,S0146,2025-12-16,0
+P00003,Compact Speaker 2,Beauty,Brand_50,2188.36,S0028,2024-08-27,0
+P00004,Smart Speaker 3,Electronics,Brand_68,1325.08,S0255,2025-04-17,0
+P00005,Compact Watch 4,Fashion,Brand_16,511.97,S0255,2025-12-15,0
+P00006,Classic Headphones 5,Sports,Brand_87,1732.53,S0128,2024-02-23,0
+P00007,Premium Lamp 6,Beauty,Brand_65,375.0,S0267,2025-09-17,0
+P00008,Compact Shirt 7,Toys,Brand_71,425.11,S0090,2026-08-23,0
+P00009,Premium Cookware 8,Fashion,Brand_11,1859.32,S0156,2024-12-12,0
+P00010,Eco Shirt 9,Sports,Brand_18,710.13,S0033,2025-03-24,1
+P00011,Eco Lamp 10,Toys,Brand_04,1437.04,S0280,2026-10-27,1
+P00012,Eco Lamp 11,Sports,Brand_55,791.5,S0027,2026-07-27,0
+P00013,Classic Watch 12,Toys,Brand_85,704.84,S0106,2025-05-07,0
+P00014,Classic Mixer 13,Beauty,Brand_35,1554.66,S0044,2025-01-22,0
+P00015,Smart Lamp 14,Beauty,Brand_10,1139.46,S0160,2026-01-25,0
+P00016,Classic Headphones 15,Home & Kitchen,Brand_79,951.97,S0149,2025-12-17,1
+P00017,Premium Cookware 16,Toys,Brand_62,1124.35,S0046,2025-04-09,0
+P00018,Pro Cookware 17,Beauty,Brand_12,3921.01,S0262,2025-09-25,0
+P00019,Pro Backpack 18,Beauty,Brand_14,1804.89,S0260,2025-03-22,0
+P00020,Eco Headphones 19,Beauty,Brand_04,2675.23,S0258,2024-09-10,0
+P00021,Compact Mixer 20,Beauty,Brand_02,1056.85,S0075,2024-09-18,0
+P00022,Compact Headphones 21,Books,Brand_42,2812.78,S0136,2025-12-31,0
+P00023,Pro Bottle 22,Beauty,Brand_89,1448.83,S0101,2025-11-10,0
+P00024,Premium Notebook 23,Electronics,Brand_19,1185.97,S0144,2024-04-04,0
+P00025,Premium Bottle 24,Electronics,Brand_35,2840.44,S0198,2024-12-27,0
+P00026,Classic Shirt 25,Grocery,Brand_73,565.87,S0153,2024-09-25,0
+P00027,Premium Mixer 26,Sports,Brand_04,1673.97,S0263,2024-09-21,0
+P00028,Eco Cookware 27,Home & Kitchen,Brand_06,991.31,S0275,2026-10-14,0
+P00029,Classic Backpack 28,Toys,Brand_60,2008.56,S0241,2026-10-17,0
+P00030,Classic Speaker 29,Grocery,Brand_42,800.35,S0106,2026-06-29,0
+P00031,Eco Notebook 30,Home & Kitchen,Brand_16,519.34,S0210,2026-07-10,0
+P00032,Compact Bottle 31,Grocery,Brand_34,606.83,S0273,2026-02-21,0
+P00033,Compact Speaker 32,Sports,Brand_20,560.7,S0078,2025-12-04,0
+P00034,Eco Backpack 33,Fashion,Brand_77,408.4,S0104,2026-04-10,0
+P00035,Eco Bottle 34,Fashion,Brand_32,596.99,S0175,2026-01-26,0
+P00036,Classic Watch 35,Toys,Brand_04,618.94,S0085,2026-01-22,1
+P00037,Pro Lamp 36,Beauty,Brand_84,921.72,S0089,2025-08-25,0
+P00038,Compact Headphones 37,Books,Brand_73,2760.0,S0080,2026-07-26,0
+P00039,Classic Bottle 38,Fashion,Brand_23,2065.94,S0021,2024-12-17,0
+P00040,Smart Notebook 39,Grocery,Brand_37,731.8,S0060,2024-11-29,0
+P00041,Smart Speaker 40,Grocery,Brand_12,962.35,S0144,2025-12-25,0
+P00042,Pro Shirt 41,Home & Kitchen,Brand_02,588.23,S0051,2026-06-06,0
+P00043,Premium Headphones 42,Toys,Brand_72,4795.83,S0254,2026-08-01,0
+P00044,Pro Headphones 43,Home & Kitchen,Brand_02,2973.26,S0071,2024-09-30,0
+P00045,Premium Notebook 44,Beauty,Brand_40,1184.82,S0015,2024-06-23,1
+P00046,Pro Notebook 45,Toys,Brand_07,498.75,S0042,2026-06-30,1
+P00047,Smart Notebook 46,Electronics,Brand_42,157.2,S0006,2026-10-18,0
+P00048,Premium Cookware 47,Books,Brand_63,640.22,S0198,2024-02-15,0
+P00049,Eco Backpack 48,Toys,Brand_37,888.58,S0167,2024-05-17,0
+P00050,Eco Backpack 49,Toys,Brand_38,895.68,S0256,2024-09-21,0
+P00051,Pro Bottle 50,Fashion,Brand_37,1493.83,S0185,2026-01-30,0
+P00052,Pro Shirt 51,Sports,Brand_86,3410.79,S0157,2024-05-01,0
+P00053,Eco Notebook 52,Grocery,Brand_68,845.46,S0246,2024-11-12,0
+P00054,Classic Speaker 53,Fashion,Brand_50,838.23,S0176,2025-01-27,1
+P00055,Premium Lamp 54,Electronics,Brand_03,1002.69,S0258,2025-02-11,0
+P00056,Smart Cookware 55,Books,Brand_63,1119.19,S0190,2025-10-16,0
+P00057,Eco Lamp 56,Fashion,Brand_11,1650.63,S0256,2024-08-02,0
+P00058,Pro Speaker 57,Toys,Brand_75,1941.15,S0182,2026-06-23,0
+P00059,Compact Watch 58,Fashion,Brand_50,1530.39,S0237,2026-09-13,0
+P00060,Smart Bottle 59,Home & Kitchen,Brand_35,792.31,S0145,2026-02-15,0
+P00061,Smart Speaker 60,Grocery,Brand_51,1011.98,S0259,2026-07-02,0
+P00062,Compact Speaker 61,Books,Brand_59,2848.19,S0177,2025-08-06,0
+P00063,Compact Headphones 62,Beauty,Brand_66,3650.4,S0279,2026-01-12,0
+P00064,Compact Shirt 63,Sports,Brand_29,447.07,S0151,2026-02-25,0
+P00065,Smart Speaker 64,Electronics,Brand_14,836.85,S0073,2025-11-05,0
+P00066,Classic Speaker 65,Books,Brand_67,1363.12,S0078,2024-02-23,0
+P00067,Smart Cookware 66,Electronics,Brand_36,1536.35,S0061,2024-04-13,0
+P00068,Smart Backpack 67,Beauty,Brand_47,1195.46,S0260,2024-06-19,1
+P00069,Smart Mixer 68,Fashion,Brand_32,956.28,S0253,2025-12-15,1
+P00070,Pro Shirt 69,Home & Kitchen,Brand_89,930.41,S0023,2025-02-01,0
+P00071,Classic Mixer 70,Sports,Brand_89,986.91,S0290,2026-09-09,0
+P00072,Premium Speaker 71,Sports,Brand_13,741.82,S0299,2026-02-07,0
+P00073,Eco Backpack 72,Grocery,Brand_35,775.15,S0242,2024-07-01,0
+P00074,Smart Mixer 73,Sports,Brand_42,975.1,S0118,2024-08-19,0
+P00075,Smart Notebook 74,Fashion,Brand_30,1515.44,S0282,2024-06-21,0
+P00076,Pro Watch 75,Beauty,Brand_01,519.83,S0108,2024-05-10,0
+P00077,Classic Backpack 76,Books,Brand_20,1085.27,S0269,2025-01-02,0
+P00078,Compact Watch 77,Fashion,Brand_44,1679.99,S0071,2026-08-11,0
+P00079,Compact Bottle 78,Toys,Brand_39,645.45,S0172,2025-02-23,0
+P00080,Classic Lamp 79,Home & Kitchen,Brand_39,1694.39,S0073,2024-07-05,1
+P00081,Smart Bottle 80,Grocery,Brand_11,2550.6,S0136,2025-11-27,0
+P00082,Eco Lamp 81,Electronics,Brand_81,2234.12,S0008,2025-04-27,0
+P00083,Premium Headphones 82,Beauty,Brand_24,482.14,S0039,2024-07-16,1
+P00084,Smart Bottle 83,Grocery,Brand_11,1994.27,S0240,2024-09-09,1
+P00085,Smart Shirt 84,Beauty,Brand_13,2790.1,S0201,2025-03-15,0
+P00086,Smart Mixer 85,Beauty,Brand_61,1185.0,S0151,2024-03-23,1
+P00087,Pro Mixer 86,Home & Kitchen,Brand_82,1291.24,S0053,2026-02-06,0
+P00088,Smart Speaker 87,Fashion,Brand_37,1588.78,S0232,2026-08-15,0
+P00089,Eco Speaker 88,Electronics,Brand_02,1367.54,S0269,2024-08-11,1
+P00090,Compact Mixer 89,Sports,Brand_48,385.32,S0050,2026-08-24,0
+P00091,Smart Speaker 90,Beauty,Brand_41,2045.95,S0120,2026-04-28,1
+P00092,Eco Shirt 91,Books,Brand_36,1769.23,S0177,2026-01-22,0
+P00093,Classic Mixer 92,Home & Kitchen,Brand_43,714.73,S0167,2026-03-25,0
+P00094,Classic Bottle 93,Toys,Brand_69,865.36,S0019,2024-08-23,0
+P00095,Classic Backpack 94,Home & Kitchen,Brand_75,767.95,S0108,2024-04-07,0
+P00096,Smart Headphones 95,Home & Kitchen,Brand_20,866.96,S0129,2024-04-16,0
+P00097,Eco Shirt 96,Electronics,Brand_02,3891.08,S0104,2026-03-02,0
+P00098,Pro Mixer 97,Sports,Brand_37,1935.4,S0089,2026-05-29,1
+P00099,Smart Bottle 98,Home & Kitchen,Brand_22,1146.47,S0227,2025-01-13,0
+P00100,Premium Lamp 99,Beauty,Brand_88,1004.38,S0210,2025-02-11,0
+P00101,Classic Speaker 100,Toys,Brand_06,3705.85,S0088,2025-05-23,0
+P00102,Pro Bottle 101,Sports,Brand_35,1604.98,S0205,2025-08-02,1
+P00103,Premium Cookware 102,Grocery,Brand_54,413.3,S0160,2025-10-05,0
+P00104,Classic Backpack 103,Grocery,Brand_69,2352.35,S0195,2025-11-26,0
+P00105,Smart Headphones 104,Sports,Brand_63,991.67,S0209,2024-06-10,0
+P00106,Classic Cookware 105,Grocery,Brand_77,569.03,S0023,2025-01-16,1
+P00107,Compact Shirt 106,Fashion,Brand_81,1229.1,S0124,2026-07-15,1
+P00108,Pro Cookware 107,Beauty,Brand_02,1538.25,S0081,2024-11-18,0
+P00109,Premium Mixer 108,Books,Brand_10,1744.47,S0288,2024-04-03,0
+P00110,Pro Watch 109,Beauty,Brand_16,1016.28,S0086,2025-01-28,0
+P00111,Smart Mixer 110,Books,Brand_18,457.3,S0287,2024-02-24,1
+P00112,Premium Backpack 111,Sports,Brand_41,435.55,S0089,2024-09-26,1
+P00113,Smart Shirt 112,Toys,Brand_14,600.74,S0280,2025-05-25,0
+P00114,Classic Bottle 113,Electronics,Brand_88,2357.7,S0164,2024-10-06,1
+P00115,Pro Lamp 114,Books,Brand_44,1146.49,S0230,2025-11-09,0
+P00116,Smart Headphones 115,Sports,Brand_62,458.84,S0026,2026-09-01,1
+P00117,Pro Bottle 116,Sports,Brand_69,1270.09,S0151,2024-04-07,0
+P00118,Premium Cookware 117,Beauty,Brand_80,1762.67,S0108,2026-07-11,0
+P00119,Pro Cookware 118,Home & Kitchen,Brand_60,2319.85,S0209,2025-08-07,0
+P00120,Smart Notebook 119,Sports,Brand_82,385.83,S0290,2024-02-02,0
+P00121,Classic Speaker 120,Beauty,Brand_88,580.12,S0093,2026-08-23,0
+P00122,Compact Lamp 121,Grocery,Brand_74,961.73,S0297,2025-05-28,0
+P00123,Classic Headphones 122,Toys,Brand_87,630.46,S0012,2024-02-02,0
+P00124,Eco Notebook 123,Fashion,Brand_34,901.12,S0217,2026-06-29,0
+P00125,Pro Headphones 124,Electronics,Brand_65,1494.5,S0217,2026-08-30,0
+P00126,Smart Lamp 125,Toys,Brand_49,937.01,S0018,2025-01-05,0
+P00127,Classic Mixer 126,Sports,Brand_34,1434.97,S0291,2024-09-16,0
+P00128,Eco Bottle 127,Books,Brand_07,1612.28,S0064,2025-10-15,0
+P00129,Classic Backpack 128,Toys,Brand_23,2869.01,S0068,2026-07-15,0
+P00130,Classic Watch 129,Grocery,Brand_52,527.63,S0004,2024-10-19,0
+P00131,Premium Headphones 130,Grocery,Brand_61,1990.98,S0200,2025-02-24,0
+P00132,Pro Backpack 131,Fashion,Brand_15,915.36,S0012,2026-10-01,0
+P00133,Premium Notebook 132,Fashion,Brand_72,2219.76,S0089,2025-03-04,0
+P00134,Pro Bottle 133,Fashion,Brand_54,683.01,S0209,2025-04-27,0
+P00135,Premium Notebook 134,Sports,Brand_71,1137.94,S0017,2024-06-18,0
+P00136,Smart Backpack 135,Fashion,Brand_34,2298.55,S0046,2024-11-01,0
+P00137,Compact Shirt 136,Toys,Brand_12,869.57,S0190,2024-05-26,0
+P00138,Classic Notebook 137,Fashion,Brand_82,1877.86,S0121,2026-03-21,0
+P00139,Premium Lamp 138,Grocery,Brand_55,5631.12,S0116,2024-02-08,0
+P00140,Classic Shirt 139,Beauty,Brand_67,1031.6,S0280,2024-06-05,1
+P00141,Pro Shirt 140,Home & Kitchen,Brand_48,320.64,S0074,2025-02-01,0
+P00142,Pro Speaker 141,Sports,Brand_78,307.74,S0186,2025-07-09,0
+P00143,Compact Cookware 142,Books,Brand_55,1053.35,S0262,2024-01-26,1
+P00144,Premium Speaker 143,Fashion,Brand_75,919.77,S0109,2025-07-31,0
+P00145,Pro Shirt 144,Books,Brand_04,2500.09,S0071,2025-12-29,1
+P00146,Compact Notebook 145,Home & Kitchen,Brand_30,505.31,S0070,2026-09-29,0
+P00147,Premium Shirt 146,Fashion,Brand_06,1999.19,S0093,2026-04-11,0
+P00148,Smart Notebook 147,Beauty,Brand_60,1566.14,S0202,2026-01-21,0
+P00149,Premium Lamp 148,Sports,Brand_36,1773.69,S0263,2026-06-04,0
+P00150,Premium Watch 149,Toys,Brand_66,1742.04,S0127,2026-11-06,0
+P00151,Premium Backpack 150,Fashion,Brand_80,1726.09,S0279,2026-01-16,0
+P00152,Compact Speaker 151,Grocery,Brand_79,642.74,S0115,2025-07-03,0
+P00153,Compact Cookware 152,Beauty,Brand_11,3668.03,S0221,2026-10-15,0
+P00154,Compact Headphones 153,Beauty,Brand_77,341.07,S0206,2024-04-30,1
+P00155,Smart Lamp 154,Electronics,Brand_63,1341.36,S0054,2026-02-21,0
+P00156,Smart Bottle 155,Electronics,Brand_75,1099.16,S0131,2026-09-18,1
+P00157,Pro Watch 156,Books,Brand_44,1110.8,S0067,2026-06-18,0
+P00158,Pro Watch 157,Toys,Brand_12,4291.28,S0065,2024-02-28,0
+P00159,Classic Speaker 158,Beauty,Brand_06,939.95,S0275,2025-12-18,0
+P00160,Eco Bottle 159,Toys,Brand_03,1212.05,S0069,2026-07-26,0
+P00161,Eco Bottle 160,Sports,Brand_46,1319.26,S0258,2026-04-02,1
+P00162,Classic Watch 161,Grocery,Brand_36,501.69,S0297,2025-05-30,0
+P00163,Smart Bottle 162,Beauty,Brand_53,959.05,S0273,2024-08-16,0
+P00164,Premium Mixer 163,Fashion,Brand_42,1256.46,S0151,2024-04-02,0
+P00165,Compact Shirt 164,Grocery,Brand_77,488.75,S0180,2024-04-06,0
+P00166,Eco Shirt 165,Home & Kitchen,Brand_71,3063.67,S0043,2025-02-09,1
+P00167,Classic Cookware 166,Toys,Brand_52,644.92,S0290,2025-09-26,0
+P00168,Eco Lamp 167,Toys,Brand_43,712.38,S0155,2026-07-26,0
+P00169,Compact Mixer 168,Home & Kitchen,Brand_70,623.87,S0028,2026-05-31,0
+P00170,Compact Backpack 169,Beauty,Brand_40,959.82,S0036,2024-09-23,1
+P00171,Pro Shirt 170,Sports,Brand_87,2358.0,S0188,2026-01-09,0
+P00172,Classic Lamp 171,Toys,Brand_89,765.43,S0171,2026-05-12,0
+P00173,Compact Speaker 172,Books,Brand_51,2690.09,S0236,2024-08-26,0
+P00174,Compact Watch 173,Sports,Brand_11,3217.88,S0279,2025-12-08,0
+P00175,Premium Bottle 174,Grocery,Brand_73,1417.79,S0134,2024-07-14,0
+P00176,Compact Cookware 175,Books,Brand_45,2317.27,S0162,2026-08-23,0
+P00177,Classic Bottle 176,Toys,Brand_64,1149.96,S0056,2025-10-15,1
+P00178,Premium Bottle 177,Fashion,Brand_26,643.38,S0070,2024-02-25,0
+P00179,Premium Watch 178,Books,Brand_33,1697.56,S0243,2026-08-16,1
+P00180,Eco Lamp 179,Beauty,Brand_67,830.64,S0132,2025-10-27,0
+P00181,Smart Backpack 180,Grocery,Brand_14,984.64,S0072,2026-06-25,0
+P00182,Smart Speaker 181,Electronics,Brand_26,969.06,S0223,2024-12-19,0
+P00183,Premium Shirt 182,Beauty,Brand_19,2532.54,S0104,2024-09-08,0
+P00184,Premium Watch 183,Sports,Brand_60,2957.86,S0231,2026-03-07,1
+P00185,Classic Cookware 184,Sports,Brand_67,4467.92,S0201,2024-11-03,0
+P00186,Classic Cookware 185,Fashion,Brand_42,634.12,S0187,2025-08-18,0
+P00187,Eco Mixer 186,Grocery,Brand_26,2171.32,S0038,2025-02-19,0
+P00188,Eco Mixer 187,Home & Kitchen,Brand_71,594.34,S0029,2026-04-25,0
+P00189,Premium Backpack 188,Beauty,Brand_15,884.72,S0175,2026-04-03,0
+P00190,Eco Lamp 189,Books,Brand_22,828.99,S0085,2026-08-16,0
+P00191,Eco Headphones 190,Beauty,Brand_79,679.57,S0262,2025-06-01,0
+P00192,Smart Bottle 191,Electronics,Brand_52,1147.64,S0165,2025-11-06,0
+P00193,Premium Headphones 192,Electronics,Brand_31,1206.21,S0075,2025-02-22,0
+P00194,Smart Speaker 193,Beauty,Brand_35,1179.42,S0040,2026-08-30,0
+P00195,Compact Speaker 194,Electronics,Brand_59,1297.93,S0295,2024-03-07,0
+P00196,Classic Mixer 195,Electronics,Brand_52,782.45,S0026,2026-05-29,0
+P00197,Compact Backpack 196,Books,Brand_84,1584.01,S0105,2026-09-13,0
+P00198,Smart Backpack 197,Toys,Brand_80,1592.81,S0004,2024-12-21,0
+P00199,Smart Bottle 198,Home & Kitchen,Brand_69,1478.37,S0043,2024-09-26,0
+P00200,Premium Notebook 199,Toys,Brand_50,3062.75,S0106,2024-03-22,0
+P00201,Premium Mixer 200,Sports,Brand_03,1988.04,S0022,2025-09-29,0
+P00202,Compact Headphones 201,Toys,Brand_35,2903.53,S0007,2026-09-20,0
+P00203,Smart Lamp 202,Electronics,Brand_08,2334.41,S0031,2024-12-15,0
+P00204,Eco Watch 203,Books,Brand_84,566.9,S0033,2024-05-10,0
+P00205,Eco Speaker 204,Toys,Brand_15,594.1,S0127,2026-06-22,0
+P00206,Pro Watch 205,Electronics,Brand_34,921.84,S0270,2026-10-11,0
+P00207,Compact Lamp 206,Books,Brand_66,1104.26,S0155,2026-04-25,0
+P00208,Pro Speaker 207,Books,Brand_53,523.53,S0051,2024-01-26,1
+P00209,Smart Headphones 208,Home & Kitchen,Brand_11,857.58,S0179,2025-03-14,0
+P00210,Eco Mixer 209,Grocery,Brand_88,2643.69,S0287,2026-10-04,0
+P00211,Smart Lamp 210,Beauty,Brand_24,834.56,S0248,2024-11-07,0
+P00212,Smart Speaker 211,Books,Brand_35,1063.07,S0250,2025-06-01,0
+P00213,Premium Speaker 212,Books,Brand_09,505.08,S0031,2026-02-19,0
+P00214,Premium Shirt 213,Beauty,Brand_47,1688.62,S0241,2025-02-05,0
+P00215,Eco Speaker 214,Beauty,Brand_60,1012.92,S0220,2026-07-21,0
+P00216,Premium Bottle 215,Home & Kitchen,Brand_35,1666.47,S0151,2026-06-07,0
+P00217,Eco Shirt 216,Beauty,Brand_32,754.76,S0059,2026-08-28,0
+P00218,Smart Headphones 217,Fashion,Brand_67,1275.81,S0146,2025-04-30,1
+P00219,Compact Bottle 218,Home & Kitchen,Brand_87,924.01,S0130,2026-06-27,0
+P00220,Smart Notebook 219,Sports,Brand_76,1400.71,S0053,2025-10-03,1
+P00221,Pro Shirt 220,Sports,Brand_05,1495.99,S0256,2025-03-17,0
+P00222,Pro Notebook 221,Grocery,Brand_28,981.98,S0199,2024-02-11,0
+P00223,Smart Watch 222,Fashion,Brand_24,3697.89,S0235,2025-06-14,1
+P00224,Premium Notebook 223,Toys,Brand_64,1115.24,S0157,2024-12-12,1
+P00225,Smart Cookware 224,Books,Brand_08,763.03,S0097,2026-09-04,0
+P00226,Smart Watch 225,Electronics,Brand_53,1639.61,S0131,2026-08-31,0
+P00227,Premium Mixer 226,Toys,Brand_80,713.71,S0062,2024-10-18,0
+P00228,Pro Lamp 227,Books,Brand_65,2163.53,S0035,2024-03-30,0
+P00229,Compact Bottle 228,Grocery,Brand_30,1008.34,S0166,2025-01-08,0
+P00230,Premium Headphones 229,Toys,Brand_35,730.4,S0040,2024-10-06,0
+P00231,Premium Bottle 230,Fashion,Brand_15,1287.95,S0101,2026-05-20,0
+P00232,Compact Shirt 231,Electronics,Brand_79,2026.74,S0116,2025-07-13,0
+P00233,Premium Shirt 232,Sports,Brand_05,1912.1,S0270,2024-07-19,0
+P00234,Premium Watch 233,Electronics,Brand_31,1474.8,S0034,2024-01-18,1
+P00235,Compact Lamp 234,Books,Brand_23,3625.78,S0274,2025-02-03,0
+P00236,Premium Backpack 235,Home & Kitchen,Brand_64,1053.86,S0250,2025-11-06,0
+P00237,Pro Backpack 236,Home & Kitchen,Brand_11,1034.33,S0221,2024-07-04,0
+P00238,Classic Lamp 237,Toys,Brand_75,3284.96,S0282,2026-10-11,0
+P00239,Smart Notebook 238,Sports,Brand_19,827.07,S0234,2024-04-16,1
+P00240,Compact Speaker 239,Home & Kitchen,Brand_61,2063.1,S0212,2025-09-21,0
+P00241,Eco Notebook 240,Toys,Brand_21,2066.05,S0040,2025-02-17,0
+P00242,Premium Notebook 241,Home & Kitchen,Brand_34,542.51,S0117,2025-12-22,0
+P00243,Classic Watch 242,Beauty,Brand_30,1791.07,S0295,2025-12-26,1
+P00244,Compact Headphones 243,Home & Kitchen,Brand_85,707.02,S0071,2026-03-05,0
+P00245,Eco Shirt 244,Home & Kitchen,Brand_22,1178.19,S0115,2026-10-24,0
+P00246,Eco Shirt 245,Grocery,Brand_79,890.01,S0208,2025-04-27,0
+P00247,Classic Lamp 246,Sports,Brand_67,744.7,S0216,2024-09-27,0
+P00248,Eco Bottle 247,Sports,Brand_89,748.51,S0129,2024-02-02,1
+P00249,Compact Shirt 248,Beauty,Brand_80,825.85,S0183,2024-01-27,0
+P00250,Pro Backpack 249,Fashion,Brand_51,1438.18,S0016,2024-05-27,0
+P00251,Eco Notebook 250,Home & Kitchen,Brand_82,1080.48,S0295,2024-06-14,1
+P00252,Compact Backpack 251,Fashion,Brand_81,1058.89,S0294,2024-10-20,0
+P00253,Classic Lamp 252,Toys,Brand_68,2943.72,S0189,2026-01-26,0
+P00254,Smart Notebook 253,Fashion,Brand_54,1085.46,S0013,2024-03-26,1
+P00255,Compact Backpack 254,Fashion,Brand_61,458.51,S0138,2024-01-15,0
+P00256,Smart Mixer 255,Fashion,Brand_05,2740.08,S0092,2026-06-12,0
+P00257,Pro Mixer 256,Fashion,Brand_31,1096.94,S0064,2026-01-01,0
+P00258,Classic Speaker 257,Home & Kitchen,Brand_84,600.51,S0034,2025-05-22,0
+P00259,Compact Headphones 258,Home & Kitchen,Brand_50,727.07,S0300,2024-02-25,0
+P00260,Eco Speaker 259,Electronics,Brand_34,758.37,S0237,2024-09-19,0
+P00261,Eco Cookware 260,Beauty,Brand_17,3138.9,S0026,2024-01-16,1
+P00262,Classic Headphones 261,Electronics,Brand_62,1756.04,S0037,2026-10-25,0
+P00263,Classic Speaker 262,Fashion,Brand_05,1680.23,S0031,2026-03-05,0
+P00264,Pro Lamp 263,Electronics,Brand_47,1988.83,S0265,2025-08-28,0
+P00265,Smart Headphones 264,Grocery,Brand_63,792.16,S0212,2024-10-03,0
+P00266,Classic Notebook 265,Home & Kitchen,Brand_41,1082.41,S0226,2024-09-12,1
+P00267,Compact Mixer 266,Toys,Brand_42,333.07,S0016,2024-07-18,0
+P00268,Premium Mixer 267,Beauty,Brand_36,994.56,S0227,2026-01-19,0
+P00269,Pro Backpack 268,Beauty,Brand_03,722.62,S0052,2024-10-30,1
+P00270,Compact Cookware 269,Beauty,Brand_69,1326.37,S0126,2026-03-28,0
+P00271,Premium Lamp 270,Toys,Brand_12,901.56,S0146,2025-05-02,1
+P00272,Pro Backpack 271,Books,Brand_79,910.63,S0191,2025-10-03,1
+P00273,Classic Bottle 272,Electronics,Brand_89,1392.64,S0183,2024-12-14,0
+P00274,Smart Cookware 273,Electronics,Brand_44,794.24,S0296,2025-05-08,0
+P00275,Pro Lamp 274,Grocery,Brand_01,369.35,S0222,2024-08-06,0
+P00276,Eco Notebook 275,Grocery,Brand_64,4089.56,S0298,2024-05-03,1
+P00277,Eco Lamp 276,Beauty,Brand_30,965.33,S0173,2026-03-30,0
+P00278,Pro Notebook 277,Home & Kitchen,Brand_80,1012.85,S0225,2025-07-13,0
+P00279,Smart Mixer 278,Electronics,Brand_23,537.54,S0249,2024-04-29,1
+P00280,Classic Shirt 279,Beauty,Brand_73,854.03,S0183,2026-08-28,0
+P00281,Smart Headphones 280,Sports,Brand_19,1524.4,S0192,2025-04-18,1
+P00282,Classic Watch 281,Home & Kitchen,Brand_30,2590.59,S0031,2026-10-15,0
+P00283,Premium Shirt 282,Beauty,Brand_74,1224.53,S0018,2025-07-15,0
+P00284,Classic Lamp 283,Beauty,Brand_16,2290.49,S0150,2024-10-10,1
+P00285,Compact Speaker 284,Sports,Brand_15,1118.93,S0059,2024-03-16,0
+P00286,Classic Headphones 285,Sports,Brand_27,1411.27,S0154,2026-03-24,0
+P00287,Classic Watch 286,Grocery,Brand_10,757.38,S0207,2024-07-13,0
+P00288,Pro Lamp 287,Home & Kitchen,Brand_64,385.74,S0161,2026-06-16,0
+P00289,Eco Bottle 288,Electronics,Brand_06,1037.0,S0217,2026-05-11,0
+P00290,Classic Notebook 289,Fashion,Brand_78,729.13,S0245,2026-05-13,0
+P00291,Pro Speaker 290,Sports,Brand_07,1053.02,S0165,2026-08-13,0
+P00292,Classic Watch 291,Fashion,Brand_46,472.3,S0268,2026-02-01,1
+P00293,Pro Shirt 292,Electronics,Brand_63,1379.15,S0217,2025-01-09,0
+P00294,Smart Mixer 293,Home & Kitchen,Brand_34,2238.76,S0234,2026-01-24,0
+P00295,Pro Lamp 294,Sports,Brand_83,1381.7,S0066,2024-03-15,1
+P00296,Premium Shirt 295,Books,Brand_63,1008.66,S0108,2026-05-17,0
+P00297,Smart Cookware 296,Grocery,Brand_14,1701.51,S0262,2024-07-15,0
+P00298,Compact Watch 297,Toys,Brand_74,2864.56,S0292,2026-10-13,0
+P00299,Classic Lamp 298,Home & Kitchen,Brand_54,1877.19,S0142,2026-03-30,1
+P00300,Pro Headphones 299,Fashion,Brand_85,1753.96,S0281,2025-07-06,0
+P00301,Premium Cookware 300,Grocery,Brand_54,1554.24,S0253,2024-05-26,0
+P00302,Classic Bottle 301,Sports,Brand_71,2346.61,S0296,2024-06-28,0
+P00303,Smart Speaker 302,Beauty,Brand_26,1381.48,S0074,2025-10-30,0
+P00304,Smart Cookware 303,Beauty,Brand_16,1439.41,S0111,2026-08-30,0
+P00305,Pro Cookware 304,Home & Kitchen,Brand_35,274.19,S0018,2026-09-26,0
+P00306,Classic Lamp 305,Sports,Brand_76,1415.81,S0197,2026-02-09,1
+P00307,Compact Speaker 306,Home & Kitchen,Brand_82,445.81,S0029,2025-04-14,0
+P00308,Smart Shirt 307,Home & Kitchen,Brand_90,1329.91,S0079,2024-07-18,0
+P00309,Pro Shirt 308,Beauty,Brand_71,1911.23,S0011,2024-08-18,0
+P00310,Premium Speaker 309,Grocery,Brand_45,1435.92,S0204,2026-01-14,0
+P00311,Classic Speaker 310,Beauty,Brand_01,1223.63,S0251,2025-12-22,0
+P00312,Smart Lamp 311,Beauty,Brand_79,582.09,S0226,2024-07-20,0
+P00313,Pro Shirt 312,Beauty,Brand_27,830.53,S0148,2024-10-30,1
+P00314,Pro Watch 313,Electronics,Brand_33,613.99,S0132,2026-02-12,0
+P00315,Eco Notebook 314,Toys,Brand_87,778.07,S0235,2024-11-14,0
+P00316,Premium Backpack 315,Books,Brand_23,791.28,S0028,2025-06-19,1
+P00317,Pro Shirt 316,Electronics,Brand_28,1565.58,S0281,2026-04-14,0
+P00318,Smart Lamp 317,Books,Brand_04,1921.93,S0190,2025-11-03,0
+P00319,Compact Shirt 318,Beauty,Brand_37,1041.21,S0254,2025-04-23,0
+P00320,Eco Notebook 319,Books,Brand_03,3355.41,S0191,2025-04-05,0
+P00321,Premium Bottle 320,Fashion,Brand_42,267.9,S0144,2026-09-25,1
+P00322,Classic Backpack 321,Electronics,Brand_39,485.83,S0270,2025-12-05,0
+P00323,Eco Lamp 322,Grocery,Brand_09,1802.78,S0132,2024-09-25,1
+P00324,Classic Notebook 323,Toys,Brand_68,3415.56,S0027,2024-09-14,0
+P00325,Premium Shirt 324,Electronics,Brand_58,1087.3,S0034,2024-01-25,0
+P00326,Compact Mixer 325,Electronics,Brand_87,393.35,S0043,2026-08-25,0
+P00327,Smart Lamp 326,Home & Kitchen,Brand_29,974.81,S0011,2026-06-28,0
+P00328,Compact Backpack 327,Fashion,Brand_46,1618.05,S0004,2026-09-17,0
+P00329,Classic Backpack 328,Toys,Brand_80,1113.62,S0157,2026-08-23,0
+P00330,Pro Shirt 329,Books,Brand_22,564.45,S0062,2024-09-18,0
+P00331,Smart Notebook 330,Sports,Brand_69,595.35,S0077,2026-11-12,0
+P00332,Smart Headphones 331,Fashion,Brand_38,2118.78,S0033,2025-06-10,1
+P00333,Premium Notebook 332,Sports,Brand_54,741.07,S0175,2024-11-08,0
+P00334,Eco Backpack 333,Grocery,Brand_27,1986.08,S0042,2024-04-27,0
+P00335,Compact Cookware 334,Fashion,Brand_11,1083.35,S0271,2026-03-20,0
+P00336,Compact Lamp 335,Grocery,Brand_22,719.42,S0246,2024-12-12,1
+P00337,Classic Shirt 336,Toys,Brand_10,844.61,S0077,2024-03-19,0
+P00338,Compact Headphones 337,Fashion,Brand_19,1658.32,S0174,2025-11-20,0
+P00339,Premium Bottle 338,Home & Kitchen,Brand_58,1279.97,S0167,2025-05-20,0
+P00340,Pro Cookware 339,Grocery,Brand_87,3592.08,S0132,2025-05-30,1
+P00341,Pro Speaker 340,Books,Brand_62,332.79,S0156,2025-11-22,1
+P00342,Premium Mixer 341,Sports,Brand_76,1372.11,S0016,2025-06-29,1
+P00343,Premium Bottle 342,Beauty,Brand_23,1521.52,S0215,2026-07-17,1
+P00344,Premium Lamp 343,Electronics,Brand_55,2394.23,S0286,2024-08-07,0
+P00345,Compact Lamp 344,Home & Kitchen,Brand_23,698.77,S0073,2024-06-04,0
+P00346,Pro Lamp 345,Beauty,Brand_62,695.08,S0290,2024-09-08,0
+P00347,Pro Shirt 346,Home & Kitchen,Brand_07,2572.14,S0229,2024-05-30,1
+P00348,Premium Backpack 347,Home & Kitchen,Brand_12,1937.71,S0132,2024-12-15,0
+P00349,Smart Mixer 348,Grocery,Brand_11,1625.62,S0066,2025-12-24,0
+P00350,Pro Mixer 349,Home & Kitchen,Brand_63,2275.14,S0048,2026-06-27,0
+P00351,Smart Shirt 350,Books,Brand_61,1017.62,S0056,2025-05-04,0
+P00352,Pro Notebook 351,Electronics,Brand_89,1292.44,S0288,2026-02-07,0
+P00353,Compact Backpack 352,Grocery,Brand_86,1305.33,S0055,2024-01-16,0
+P00354,Smart Headphones 353,Grocery,Brand_36,453.03,S0284,2026-06-29,0
+P00355,Compact Speaker 354,Beauty,Brand_33,2621.02,S0227,2025-02-15,0
+P00356,Compact Shirt 355,Sports,Brand_55,2593.64,S0121,2025-12-15,0
+P00357,Compact Cookware 356,Home & Kitchen,Brand_48,3663.25,S0201,2025-09-06,0
+P00358,Eco Shirt 357,Home & Kitchen,Brand_14,1664.22,S0023,2025-01-17,0
+P00359,Pro Shirt 358,Home & Kitchen,Brand_22,1663.89,S0178,2024-07-01,0
+P00360,Smart Backpack 359,Books,Brand_90,2115.04,S0158,2024-10-26,0
+P00361,Eco Shirt 360,Toys,Brand_24,1338.25,S0015,2024-01-17,0
+P00362,Eco Lamp 361,Electronics,Brand_79,512.33,S0066,2024-04-03,0
+P00363,Eco Backpack 362,Grocery,Brand_21,594.71,S0298,2025-02-21,0
+P00364,Pro Watch 363,Grocery,Brand_48,921.14,S0097,2025-03-02,0
+P00365,Premium Backpack 364,Beauty,Brand_63,4826.34,S0058,2025-04-27,0
+P00366,Smart Backpack 365,Toys,Brand_80,754.27,S0055,2024-09-25,1
+P00367,Compact Lamp 366,Sports,Brand_08,1623.02,S0099,2025-04-21,0
+P00368,Premium Notebook 367,Grocery,Brand_68,3090.06,S0049,2024-05-08,0
+P00369,Eco Shirt 368,Grocery,Brand_11,3144.26,S0018,2026-02-14,0
+P00370,Classic Speaker 369,Electronics,Brand_60,366.59,S0143,2026-09-04,1
+P00371,Compact Lamp 370,Electronics,Brand_29,963.41,S0282,2024-03-15,0
+P00372,Compact Notebook 371,Home & Kitchen,Brand_50,522.91,S0085,2026-08-19,0
+P00373,Eco Speaker 372,Books,Brand_23,288.23,S0054,2025-07-22,0
+P00374,Smart Bottle 373,Toys,Brand_12,2001.7,S0134,2025-06-22,0
+P00375,Eco Headphones 374,Home & Kitchen,Brand_65,2753.59,S0050,2024-03-28,1
+P00376,Pro Notebook 375,Electronics,Brand_34,430.97,S0163,2024-07-12,0
+P00377,Classic Speaker 376,Fashion,Brand_13,519.1,S0191,2026-09-03,0
+P00378,Pro Lamp 377,Electronics,Brand_44,1770.39,S0270,2025-10-12,0
+P00379,Eco Watch 378,Home & Kitchen,Brand_42,832.31,S0124,2026-10-12,0
+P00380,Eco Headphones 379,Toys,Brand_34,1611.61,S0025,2024-02-15,0
+P00381,Compact Speaker 380,Toys,Brand_66,818.09,S0188,2024-12-05,0
+P00382,Smart Backpack 381,Sports,Brand_89,1778.15,S0262,2025-07-21,0
+P00383,Compact Notebook 382,Fashion,Brand_55,1278.5,S0168,2024-04-10,0
+P00384,Compact Watch 383,Beauty,Brand_04,1413.32,S0029,2024-02-14,0
+P00385,Eco Bottle 384,Grocery,Brand_69,1280.38,S0211,2025-08-08,0
+P00386,Eco Watch 385,Toys,Brand_04,1706.4,S0070,2025-01-02,0
+P00387,Smart Speaker 386,Fashion,Brand_84,402.14,S0027,2025-04-09,0
+P00388,Smart Mixer 387,Toys,Brand_86,1425.37,S0209,2026-11-08,0
+P00389,Premium Bottle 388,Beauty,Brand_20,908.14,S0241,2026-08-12,1
+P00390,Eco Lamp 389,Toys,Brand_23,819.69,S0281,2026-06-07,0
+P00391,Smart Notebook 390,Home & Kitchen,Brand_83,1680.0,S0298,2026-07-28,1
+P00392,Compact Speaker 391,Sports,Brand_21,3754.07,S0223,2026-05-31,0
+P00393,Pro Mixer 392,Home & Kitchen,Brand_26,679.06,S0053,2025-04-15,0
+P00394,Classic Watch 393,Toys,Brand_24,1416.45,S0255,2025-08-14,0
+P00395,Compact Bottle 394,Electronics,Brand_89,1042.41,S0173,2024-05-02,0
+P00396,Pro Headphones 395,Fashion,Brand_35,464.46,S0009,2026-06-04,0
+P00397,Compact Cookware 396,Home & Kitchen,Brand_41,1747.18,S0156,2024-02-26,1
+P00398,Classic Bottle 397,Toys,Brand_54,399.17,S0231,2024-05-21,0
+P00399,Smart Bottle 398,Grocery,Brand_42,615.94,S0280,2026-03-12,0
+P00400,Smart Bottle 399,Toys,Brand_01,2757.98,S0164,2025-07-21,0
+P00401,Pro Headphones 400,Electronics,Brand_41,1478.85,S0127,2026-08-08,1
+P00402,Compact Notebook 401,Fashion,Brand_34,398.09,S0145,2024-09-13,0
+P00403,Eco Notebook 402,Beauty,Brand_29,1211.46,S0082,2026-08-21,0
+P00404,Classic Bottle 403,Books,Brand_34,2167.17,S0111,2024-02-10,1
+P00405,Eco Bottle 404,Electronics,Brand_40,3122.19,S0233,2024-04-11,1
+P00406,Eco Backpack 405,Sports,Brand_20,870.78,S0003,2026-01-03,0
+P00407,Eco Mixer 406,Books,Brand_42,1181.59,S0271,2024-10-19,0
+P00408,Pro Shirt 407,Beauty,Brand_32,1108.76,S0089,2025-10-24,0
+P00409,Smart Speaker 408,Fashion,Brand_13,1587.08,S0056,2026-06-03,0
+P00410,Compact Shirt 409,Beauty,Brand_23,392.13,S0199,2025-11-26,0
+P00411,Eco Notebook 410,Beauty,Brand_01,1089.72,S0147,2026-07-11,0
+P00412,Pro Speaker 411,Grocery,Brand_15,729.96,S0239,2024-02-02,0
+P00413,Compact Cookware 412,Books,Brand_90,2366.34,S0075,2026-10-23,0
+P00414,Premium Bottle 413,Home & Kitchen,Brand_39,388.3,S0055,2026-01-25,0
+P00415,Pro Watch 414,Beauty,Brand_83,173.57,S0097,2024-11-15,0
+P00416,Pro Speaker 415,Beauty,Brand_14,970.32,S0061,2025-11-06,1
+P00417,Eco Cookware 416,Beauty,Brand_19,1820.22,S0059,2025-09-12,0
+P00418,Pro Headphones 417,Toys,Brand_75,1182.05,S0061,2024-09-03,0
+P00419,Premium Bottle 418,Grocery,Brand_35,2977.72,S0193,2025-11-12,0
+P00420,Eco Shirt 419,Toys,Brand_28,749.17,S0116,2025-03-07,0
+P00421,Premium Backpack 420,Home & Kitchen,Brand_21,724.6,S0278,2026-07-18,0
+P00422,Compact Mixer 421,Books,Brand_89,3333.32,S0222,2025-06-20,0
+P00423,Premium Lamp 422,Fashion,Brand_12,636.34,S0162,2024-05-17,0
+P00424,Compact Cookware 423,Grocery,Brand_38,879.0,S0282,2025-05-13,1
+P00425,Classic Cookware 424,Sports,Brand_36,1259.67,S0293,2026-08-28,0
+P00426,Eco Bottle 425,Grocery,Brand_41,1769.84,S0172,2024-06-14,0
+P00427,Classic Watch 426,Toys,Brand_51,708.97,S0232,2024-03-12,0
+P00428,Eco Notebook 427,Fashion,Brand_44,2282.44,S0195,2025-01-05,0
+P00429,Premium Notebook 428,Books,Brand_25,2555.75,S0255,2025-05-14,0
+P00430,Classic Notebook 429,Grocery,Brand_84,1300.13,S0241,2025-04-27,0
+P00431,Eco Watch 430,Grocery,Brand_25,1849.76,S0009,2025-01-10,0
+P00432,Smart Headphones 431,Books,Brand_68,1135.02,S0018,2024-02-20,0
+P00433,Pro Notebook 432,Books,Brand_19,1719.52,S0074,2026-10-16,0
+P00434,Pro Watch 433,Sports,Brand_27,1625.25,S0230,2024-09-07,0
+P00435,Smart Lamp 434,Toys,Brand_81,942.51,S0146,2024-07-29,1
+P00436,Eco Headphones 435,Sports,Brand_21,679.24,S0121,2026-06-03,0
+P00437,Pro Headphones 436,Beauty,Brand_66,2622.27,S0077,2026-03-13,1
+P00438,Classic Shirt 437,Fashion,Brand_29,2329.98,S0191,2025-05-31,1
+P00439,Eco Shirt 438,Sports,Brand_63,1258.42,S0102,2025-06-17,0
+P00440,Pro Notebook 439,Electronics,Brand_61,463.42,S0012,2026-08-02,1
+P00441,Eco Lamp 440,Electronics,Brand_39,1761.98,S0178,2024-12-25,0
+P00442,Smart Watch 441,Grocery,Brand_65,3784.37,S0107,2026-05-28,0
+P00443,Classic Mixer 442,Grocery,Brand_48,1574.69,S0297,2026-06-06,0
+P00444,Eco Speaker 443,Books,Brand_07,1545.2,S0120,2024-02-29,1
+P00445,Compact Headphones 444,Electronics,Brand_11,2089.77,S0264,2025-02-19,0
+P00446,Classic Bottle 445,Books,Brand_23,1724.11,S0131,2025-08-06,1
+P00447,Premium Headphones 446,Books,Brand_23,603.9,S0266,2024-02-27,1
+P00448,Classic Headphones 447,Sports,Brand_65,1452.35,S0163,2026-02-17,0
+P00449,Smart Lamp 448,Home & Kitchen,Brand_19,1421.5,S0273,2024-02-03,0
+P00450,Pro Notebook 449,Home & Kitchen,Brand_18,623.28,S0155,2024-01-26,0
+P00451,Premium Lamp 450,Grocery,Brand_22,2120.34,S0162,2025-05-29,0
+P00452,Compact Lamp 451,Toys,Brand_65,1678.78,S0200,2024-05-11,0
+P00453,Compact Cookware 452,Electronics,Brand_37,1052.18,S0169,2025-04-11,0
+P00454,Pro Bottle 453,Home & Kitchen,Brand_76,1688.73,S0105,2024-09-28,0
+P00455,Compact Notebook 454,Toys,Brand_71,3954.55,S0025,2025-10-11,0
+P00456,Compact Mixer 455,Grocery,Brand_07,1423.17,S0163,2024-10-09,1
+P00457,Premium Bottle 456,Electronics,Brand_59,1079.62,S0170,2026-10-13,1
+P00458,Classic Cookware 457,Sports,Brand_85,618.31,S0164,2025-10-22,0
+P00459,Smart Notebook 458,Home & Kitchen,Brand_28,1714.86,S0002,2024-07-03,0
+P00460,Premium Speaker 459,Grocery,Brand_03,1137.03,S0114,2025-05-31,1
+P00461,Classic Notebook 460,Electronics,Brand_33,1768.87,S0180,2026-08-24,0
+P00462,Classic Backpack 461,Electronics,Brand_56,1066.83,S0055,2025-04-22,1
+P00463,Classic Lamp 462,Sports,Brand_84,4213.39,S0105,2025-08-27,0
+P00464,Premium Watch 463,Toys,Brand_42,2388.99,S0056,2024-10-18,0
+P00465,Pro Lamp 464,Electronics,Brand_21,585.27,S0077,2025-12-16,1
+P00466,Compact Cookware 465,Fashion,Brand_30,981.37,S0232,2026-02-18,0
+P00467,Smart Watch 466,Toys,Brand_75,1612.95,S0066,2026-07-17,0
+P00468,Smart Notebook 467,Grocery,Brand_06,885.58,S0201,2026-06-17,0
+P00469,Compact Notebook 468,Home & Kitchen,Brand_25,1265.69,S0271,2026-02-21,0
+P00470,Smart Watch 469,Fashion,Brand_44,899.62,S0270,2026-01-29,0
+P00471,Classic Bottle 470,Home & Kitchen,Brand_74,1910.11,S0059,2025-03-11,0
+P00472,Premium Notebook 471,Toys,Brand_02,1052.21,S0148,2025-12-02,0
+P00473,Smart Lamp 472,Electronics,Brand_70,1185.05,S0267,2024-04-04,0
+P00474,Pro Headphones 473,Grocery,Brand_44,922.54,S0042,2025-03-03,1
+P00475,Classic Mixer 474,Toys,Brand_42,1257.67,S0243,2025-12-06,0
+P00476,Smart Notebook 475,Home & Kitchen,Brand_88,960.42,S0288,2024-05-08,1
+P00477,Premium Cookware 476,Sports,Brand_35,653.42,S0034,2026-04-05,0
+P00478,Compact Headphones 477,Home & Kitchen,Brand_57,491.32,S0038,2024-08-02,1
+P00479,Eco Lamp 478,Fashion,Brand_76,3411.65,S0210,2024-02-21,0
+P00480,Smart Watch 479,Fashion,Brand_06,816.1,S0126,2025-10-13,0
+P00481,Smart Backpack 480,Electronics,Brand_70,1020.66,S0292,2026-11-03,0
+P00482,Eco Lamp 481,Sports,Brand_40,1398.76,S0111,2026-10-11,0
+P00483,Classic Watch 482,Grocery,Brand_46,1556.37,S0126,2024-08-25,0
+P00484,Smart Backpack 483,Sports,Brand_33,1972.88,S0204,2024-07-30,0
+P00485,Premium Notebook 484,Toys,Brand_32,2166.75,S0029,2025-11-07,1
+P00486,Compact Lamp 485,Beauty,Brand_28,1983.31,S0189,2026-01-17,0
+P00487,Classic Notebook 486,Beauty,Brand_69,2681.16,S0211,2026-04-17,1
+P00488,Smart Shirt 487,Books,Brand_81,1294.82,S0200,2024-03-28,0
+P00489,Premium Speaker 488,Books,Brand_31,717.84,S0265,2026-01-05,0
+P00490,Premium Watch 489,Fashion,Brand_77,1780.88,S0244,2024-12-24,0
+P00491,Eco Watch 490,Sports,Brand_75,463.59,S0224,2024-10-31,0
+P00492,Eco Shirt 491,Fashion,Brand_04,1870.74,S0093,2026-01-07,0
+P00493,Compact Headphones 492,Fashion,Brand_66,1324.31,S0165,2024-10-04,0
+P00494,Pro Speaker 493,Sports,Brand_40,1200.82,S0077,2026-08-13,0
+P00495,Premium Headphones 494,Books,Brand_13,1504.98,S0070,2024-03-29,1
+P00496,Compact Backpack 495,Sports,Brand_56,950.04,S0163,2025-06-13,0
+P00497,Pro Backpack 496,Home & Kitchen,Brand_40,268.53,S0096,2024-03-12,0
+P00498,Pro Bottle 497,Sports,Brand_40,2065.58,S0297,2024-11-09,0
+P00499,Classic Lamp 498,Toys,Brand_10,2136.73,S0272,2026-04-14,0
+P00500,Pro Watch 499,Electronics,Brand_28,1287.87,S0138,2025-06-17,0
+P00501,Classic Watch 500,Electronics,Brand_23,1978.78,S0130,2025-06-11,0
+P00502,Eco Cookware 501,Beauty,Brand_02,3464.81,S0162,2025-11-07,0
+P00503,Pro Cookware 502,Sports,Brand_57,688.03,S0189,2025-09-13,1
+P00504,Classic Bottle 503,Grocery,Brand_55,888.79,S0021,2024-08-15,0
+P00505,Classic Cookware 504,Grocery,Brand_48,859.4,S0196,2025-09-05,0
+P00506,Classic Watch 505,Sports,Brand_82,2637.67,S0252,2025-12-24,1
+P00507,Compact Headphones 506,Sports,Brand_32,944.11,S0161,2024-01-12,1
+P00508,Eco Backpack 507,Toys,Brand_50,797.04,S0060,2025-11-19,0
+P00509,Eco Lamp 508,Sports,Brand_33,899.82,S0246,2025-06-06,0
+P00510,Classic Speaker 509,Toys,Brand_51,320.84,S0252,2025-03-17,0
+P00511,Compact Headphones 510,Toys,Brand_07,872.12,S0028,2024-04-21,0
+P00512,Eco Notebook 511,Fashion,Brand_38,1602.78,S0119,2025-05-22,0
+P00513,Compact Watch 512,Fashion,Brand_68,862.76,S0045,2025-01-28,0
+P00514,Premium Lamp 513,Fashion,Brand_67,1867.29,S0179,2024-02-25,0
+P00515,Classic Speaker 514,Beauty,Brand_73,3707.53,S0299,2025-02-03,0
+P00516,Pro Watch 515,Grocery,Brand_90,2088.06,S0034,2024-11-16,0
+P00517,Compact Backpack 516,Toys,Brand_53,6745.15,S0059,2026-11-14,1
+P00518,Pro Headphones 517,Fashion,Brand_12,1414.72,S0013,2025-02-28,0
+P00519,Premium Bottle 518,Fashion,Brand_62,749.99,S0257,2024-12-27,0
+P00520,Classic Shirt 519,Electronics,Brand_71,993.11,S0236,2026-06-12,0
+P00521,Eco Notebook 520,Books,Brand_34,1056.27,S0189,2026-03-24,0
+P00522,Pro Backpack 521,Fashion,Brand_05,1753.17,S0102,2026-07-06,1
+P00523,Smart Backpack 522,Home & Kitchen,Brand_35,1341.94,S0289,2026-01-30,0
+P00524,Classic Notebook 523,Fashion,Brand_11,1365.39,S0076,2026-08-11,0
+P00525,Pro Mixer 524,Grocery,Brand_79,533.34,S0223,2026-10-20,0
+P00526,Classic Notebook 525,Grocery,Brand_37,1255.4,S0193,2025-05-06,0
+P00527,Smart Mixer 526,Sports,Brand_49,2483.87,S0010,2026-07-18,0
+P00528,Premium Speaker 527,Sports,Brand_07,1459.54,S0131,2024-08-16,1
+P00529,Smart Cookware 528,Home & Kitchen,Brand_53,1083.7,S0156,2024-08-27,1
+P00530,Smart Backpack 529,Home & Kitchen,Brand_48,2576.34,S0170,2024-10-06,0
+P00531,Premium Shirt 530,Grocery,Brand_36,1128.14,S0200,2025-03-13,0
+P00532,Pro Speaker 531,Fashion,Brand_18,627.42,S0268,2026-01-03,0
+P00533,Premium Headphones 532,Books,Brand_54,3140.59,S0088,2024-11-12,0
+P00534,Classic Headphones 533,Beauty,Brand_65,1318.44,S0296,2024-09-09,1
+P00535,Smart Headphones 534,Books,Brand_11,795.54,S0026,2026-09-23,0
+P00536,Pro Speaker 535,Home & Kitchen,Brand_64,1362.54,S0053,2024-03-19,0
+P00537,Classic Backpack 536,Books,Brand_25,723.02,S0099,2026-06-12,0
+P00538,Classic Watch 537,Toys,Brand_45,1014.81,S0063,2025-12-25,1
+P00539,Eco Notebook 538,Fashion,Brand_31,598.32,S0036,2026-02-26,1
+P00540,Eco Backpack 539,Books,Brand_14,887.81,S0236,2025-06-11,0
+P00541,Pro Bottle 540,Books,Brand_50,565.95,S0160,2025-09-16,1
+P00542,Smart Bottle 541,Fashion,Brand_13,1831.92,S0198,2025-05-30,0
+P00543,Classic Cookware 542,Books,Brand_57,513.41,S0016,2024-08-02,0
+P00544,Pro Shirt 543,Fashion,Brand_42,1328.49,S0168,2025-11-04,0
+P00545,Pro Mixer 544,Books,Brand_74,164.58,S0157,2026-11-10,0
+P00546,Compact Watch 545,Books,Brand_16,2049.57,S0273,2026-03-14,0
+P00547,Premium Shirt 546,Sports,Brand_16,995.0,S0006,2024-06-05,0
+P00548,Classic Bottle 547,Toys,Brand_44,1025.93,S0181,2025-10-12,0
+P00549,Classic Notebook 548,Sports,Brand_07,1397.56,S0196,2025-03-16,1
+P00550,Eco Bottle 549,Books,Brand_83,447.55,S0141,2026-09-21,1
+P00551,Compact Notebook 550,Books,Brand_56,546.65,S0124,2025-11-23,0
+P00552,Premium Headphones 551,Fashion,Brand_04,1480.92,S0294,2026-06-14,0
+P00553,Smart Bottle 552,Books,Brand_22,1338.17,S0039,2026-07-17,0
+P00554,Eco Cookware 553,Beauty,Brand_11,1399.29,S0159,2024-12-23,0
+P00555,Premium Backpack 554,Books,Brand_29,1353.18,S0162,2024-09-14,0
+P00556,Compact Watch 555,Grocery,Brand_28,2302.8,S0138,2025-07-02,0
+P00557,Classic Mixer 556,Fashion,Brand_13,938.67,S0123,2026-09-11,1
+P00558,Classic Lamp 557,Electronics,Brand_09,584.09,S0175,2025-07-26,1
+P00559,Classic Notebook 558,Fashion,Brand_14,689.38,S0023,2024-03-03,1
+P00560,Classic Bottle 559,Beauty,Brand_34,835.7,S0142,2026-08-18,1
+P00561,Eco Backpack 560,Grocery,Brand_46,1343.05,S0180,2024-08-10,0
+P00562,Premium Shirt 561,Home & Kitchen,Brand_34,910.29,S0106,2026-11-06,1
+P00563,Premium Bottle 562,Beauty,Brand_80,1666.52,S0146,2024-03-27,0
+P00564,Premium Notebook 563,Books,Brand_39,2846.2,S0034,2024-06-29,0
+P00565,Eco Shirt 564,Books,Brand_42,928.38,S0244,2024-08-22,0
+P00566,Pro Backpack 565,Sports,Brand_74,1581.07,S0061,2025-01-18,0
+P00567,Classic Bottle 566,Fashion,Brand_77,1612.6,S0020,2024-04-28,0
+P00568,Premium Shirt 567,Toys,Brand_87,1033.02,S0300,2025-04-28,1
+P00569,Compact Backpack 568,Beauty,Brand_63,689.52,S0157,2024-09-09,0
+P00570,Eco Notebook 569,Grocery,Brand_13,1474.72,S0242,2024-08-14,1
+P00571,Smart Notebook 570,Toys,Brand_69,532.53,S0161,2025-08-03,0
+P00572,Premium Speaker 571,Home & Kitchen,Brand_09,1094.06,S0058,2024-03-15,1
+P00573,Pro Lamp 572,Beauty,Brand_56,437.04,S0234,2025-09-19,1
+P00574,Eco Shirt 573,Books,Brand_38,7531.27,S0191,2024-10-01,0
+P00575,Pro Shirt 574,Home & Kitchen,Brand_58,611.03,S0291,2025-05-17,0
+P00576,Eco Mixer 575,Grocery,Brand_27,985.3,S0220,2026-05-18,1
+P00577,Smart Notebook 576,Books,Brand_29,2969.76,S0012,2024-09-12,0
+P00578,Premium Mixer 577,Books,Brand_02,235.03,S0049,2026-03-14,1
+P00579,Eco Cookware 578,Toys,Brand_71,1971.77,S0228,2025-09-17,1
+P00580,Smart Watch 579,Toys,Brand_51,1306.19,S0151,2025-09-13,0
+P00581,Premium Watch 580,Fashion,Brand_79,1113.82,S0189,2026-07-20,0
+P00582,Smart Notebook 581,Sports,Brand_33,4290.47,S0156,2024-06-16,0
+P00583,Compact Cookware 582,Home & Kitchen,Brand_27,711.04,S0222,2025-12-01,0
+P00584,Eco Backpack 583,Fashion,Brand_22,1024.98,S0214,2025-02-26,0
+P00585,Eco Notebook 584,Beauty,Brand_76,1435.88,S0273,2025-01-18,0
+P00586,Smart Headphones 585,Fashion,Brand_90,5308.72,S0246,2025-04-26,1
+P00587,Pro Lamp 586,Fashion,Brand_66,1300.2,S0150,2024-11-08,0
+P00588,Classic Shirt 587,Grocery,Brand_38,2225.84,S0137,2026-08-13,1
+P00589,Compact Backpack 588,Beauty,Brand_34,1300.54,S0049,2025-08-02,0
+P00590,Smart Shirt 589,Sports,Brand_33,2982.35,S0019,2026-09-03,0
+P00591,Eco Shirt 590,Fashion,Brand_49,1213.66,S0246,2025-07-01,0
+P00592,Smart Notebook 591,Sports,Brand_43,1305.63,S0197,2025-09-12,0
+P00593,Compact Shirt 592,Fashion,Brand_81,843.61,S0150,2025-10-17,0
+P00594,Classic Headphones 593,Toys,Brand_31,1268.7,S0161,2026-09-28,0
+P00595,Smart Bottle 594,Grocery,Brand_63,952.07,S0078,2026-10-25,0
+P00596,Compact Lamp 595,Sports,Brand_01,785.75,S0063,2026-05-31,0
+P00597,Premium Lamp 596,Fashion,Brand_43,4995.69,S0162,2024-05-04,1
+P00598,Pro Headphones 597,Fashion,Brand_02,989.42,S0008,2025-06-05,1
+P00599,Pro Mixer 598,Toys,Brand_02,1802.39,S0058,2026-04-01,1
+P00600,Eco Cookware 599,Sports,Brand_49,1693.02,S0151,2024-11-30,1
+P00601,Smart Shirt 600,Books,Brand_20,1361.8,S0230,2026-08-10,0
+P00602,Classic Bottle 601,Electronics,Brand_01,527.55,S0182,2024-11-22,0
+P00603,Smart Headphones 602,Sports,Brand_13,698.15,S0059,2024-07-12,1
+P00604,Premium Watch 603,Sports,Brand_27,2142.01,S0017,2025-08-27,0
+P00605,Classic Headphones 604,Beauty,Brand_73,743.39,S0187,2025-03-22,0
+P00606,Compact Cookware 605,Books,Brand_14,378.41,S0064,2026-11-06,0
+P00607,Eco Lamp 606,Grocery,Brand_40,2791.5,S0239,2026-04-14,1
+P00608,Smart Headphones 607,Books,Brand_13,567.95,S0015,2024-05-24,0
+P00609,Eco Bottle 608,Toys,Brand_17,1029.82,S0272,2026-01-25,0
+P00610,Compact Watch 609,Toys,Brand_31,990.43,S0232,2024-04-02,0
+P00611,Premium Speaker 610,Sports,Brand_20,576.26,S0196,2026-10-27,0
+P00612,Smart Speaker 611,Home & Kitchen,Brand_82,1751.23,S0116,2026-04-30,0
+P00613,Classic Bottle 612,Electronics,Brand_45,839.06,S0177,2024-08-10,0
+P00614,Eco Lamp 613,Toys,Brand_08,2818.22,S0149,2026-06-23,0
+P00615,Eco Headphones 614,Beauty,Brand_10,755.93,S0198,2024-10-05,0
+P00616,Eco Backpack 615,Grocery,Brand_61,912.08,S0110,2024-08-31,1
+P00617,Premium Shirt 616,Home & Kitchen,Brand_67,641.84,S0041,2025-08-04,0
+P00618,Premium Notebook 617,Fashion,Brand_31,576.55,S0050,2026-05-15,0
+P00619,Pro Watch 618,Home & Kitchen,Brand_84,1219.09,S0290,2026-01-14,0
+P00620,Pro Mixer 619,Fashion,Brand_20,913.03,S0018,2025-08-07,0
+P00621,Smart Shirt 620,Grocery,Brand_50,2421.36,S0207,2024-04-20,0
+P00622,Premium Lamp 621,Grocery,Brand_83,456.02,S0115,2026-08-03,1
+P00623,Compact Headphones 622,Grocery,Brand_32,893.39,S0063,2025-01-17,0
+P00624,Eco Cookware 623,Electronics,Brand_25,753.71,S0053,2024-07-25,1
+P00625,Smart Watch 624,Home & Kitchen,Brand_52,1788.78,S0207,2024-08-21,0
+P00626,Pro Watch 625,Fashion,Brand_72,666.61,S0167,2025-01-03,1
+P00627,Premium Mixer 626,Toys,Brand_59,1864.97,S0044,2026-01-02,1
+P00628,Premium Watch 627,Sports,Brand_82,1926.45,S0229,2024-05-23,1
+P00629,Eco Mixer 628,Sports,Brand_51,1073.75,S0116,2025-04-23,0
+P00630,Smart Headphones 629,Beauty,Brand_40,1483.36,S0096,2024-04-15,0
+P00631,Pro Speaker 630,Books,Brand_70,3353.91,S0073,2024-03-12,0
+P00632,Compact Lamp 631,Grocery,Brand_08,1786.67,S0267,2024-06-29,0
+P00633,Smart Cookware 632,Fashion,Brand_61,574.46,S0227,2024-11-20,0
+P00634,Premium Shirt 633,Sports,Brand_52,1120.51,S0026,2025-11-25,0
+P00635,Classic Headphones 634,Home & Kitchen,Brand_10,1814.15,S0299,2025-05-17,1
+P00636,Eco Mixer 635,Books,Brand_32,997.05,S0210,2025-09-06,0
+P00637,Eco Notebook 636,Books,Brand_40,3628.42,S0222,2025-10-19,0
+P00638,Pro Mixer 637,Grocery,Brand_21,1317.35,S0278,2024-05-13,0
+P00639,Eco Notebook 638,Toys,Brand_03,1220.06,S0179,2024-01-20,0
+P00640,Classic Notebook 639,Beauty,Brand_64,246.4,S0091,2026-11-09,0
+P00641,Eco Headphones 640,Toys,Brand_57,1315.62,S0125,2025-11-25,0
+P00642,Smart Cookware 641,Books,Brand_85,708.39,S0121,2026-03-14,0
+P00643,Pro Headphones 642,Books,Brand_74,911.99,S0299,2024-11-26,0
+P00644,Compact Headphones 643,Grocery,Brand_34,1512.48,S0207,2025-12-24,0
+P00645,Pro Mixer 644,Beauty,Brand_16,985.29,S0205,2026-10-10,0
+P00646,Compact Cookware 645,Home & Kitchen,Brand_86,338.63,S0109,2024-03-04,1
+P00647,Premium Cookware 646,Toys,Brand_49,562.02,S0165,2025-01-14,1
+P00648,Pro Bottle 647,Fashion,Brand_45,2483.42,S0089,2024-08-27,0
+P00649,Classic Speaker 648,Grocery,Brand_42,829.28,S0071,2024-05-17,0
+P00650,Compact Mixer 649,Toys,Brand_64,1832.07,S0151,2026-10-14,1
+P00651,Compact Lamp 650,Grocery,Brand_17,2116.97,S0018,2025-07-11,0
+P00652,Smart Mixer 651,Toys,Brand_65,2286.41,S0298,2026-05-18,0
+P00653,Compact Watch 652,Electronics,Brand_45,4568.27,S0053,2025-04-17,0
+P00654,Classic Mixer 653,Toys,Brand_36,1107.56,S0199,2025-10-10,0
+P00655,Smart Mixer 654,Books,Brand_62,777.7,S0090,2025-12-25,0
+P00656,Classic Headphones 655,Sports,Brand_51,1486.04,S0157,2026-01-27,0
+P00657,Premium Lamp 656,Toys,Brand_87,1947.22,S0218,2026-02-24,1
+P00658,Pro Speaker 657,Sports,Brand_56,3129.41,S0012,2025-11-26,1
+P00659,Eco Backpack 658,Fashion,Brand_83,1399.12,S0161,2025-08-10,0
+P00660,Pro Lamp 659,Beauty,Brand_64,1602.7,S0273,2026-02-25,0
+P00661,Smart Headphones 660,Fashion,Brand_57,1523.86,S0284,2025-09-27,0
+P00662,Compact Bottle 661,Toys,Brand_49,623.67,S0072,2024-04-10,0
+P00663,Compact Watch 662,Beauty,Brand_30,637.57,S0293,2025-01-12,1
+P00664,Premium Backpack 663,Fashion,Brand_36,642.19,S0135,2025-11-03,0
+P00665,Classic Bottle 664,Sports,Brand_34,483.51,S0153,2025-10-14,1
+P00666,Premium Headphones 665,Fashion,Brand_65,3138.88,S0147,2025-07-24,0
+P00667,Premium Cookware 666,Electronics,Brand_72,1446.19,S0172,2026-11-08,0
+P00668,Pro Shirt 667,Beauty,Brand_16,1358.2,S0179,2026-04-30,0
+P00669,Eco Backpack 668,Sports,Brand_04,1230.42,S0184,2024-09-26,0
+P00670,Eco Mixer 669,Toys,Brand_22,1346.18,S0185,2026-01-20,0
+P00671,Classic Speaker 670,Fashion,Brand_27,991.39,S0252,2024-10-26,0
+P00672,Compact Backpack 671,Fashion,Brand_73,4973.73,S0274,2025-08-24,1
+P00673,Premium Speaker 672,Fashion,Brand_29,2767.26,S0117,2026-01-04,0
+P00674,Pro Speaker 673,Grocery,Brand_45,1084.9,S0168,2026-10-06,0
+P00675,Pro Speaker 674,Grocery,Brand_86,3307.03,S0131,2025-04-20,0
+P00676,Pro Lamp 675,Home & Kitchen,Brand_10,531.34,S0096,2024-12-02,0
+P00677,Premium Backpack 676,Toys,Brand_83,703.94,S0086,2024-08-13,0
+P00678,Classic Mixer 677,Grocery,Brand_70,997.26,S0040,2025-06-07,0
+P00679,Premium Lamp 678,Toys,Brand_83,1166.32,S0247,2026-10-19,0
+P00680,Eco Notebook 679,Books,Brand_54,1286.87,S0058,2025-11-29,0
+P00681,Eco Shirt 680,Sports,Brand_30,868.04,S0020,2025-12-07,1
+P00682,Classic Notebook 681,Toys,Brand_48,748.89,S0163,2025-04-29,0
+P00683,Premium Lamp 682,Beauty,Brand_39,398.37,S0033,2024-07-23,1
+P00684,Compact Watch 683,Grocery,Brand_37,848.11,S0264,2025-04-08,0
+P00685,Smart Notebook 684,Grocery,Brand_55,3421.35,S0137,2024-03-19,0
+P00686,Premium Bottle 685,Fashion,Brand_33,2168.24,S0267,2026-11-11,0
+P00687,Smart Notebook 686,Home & Kitchen,Brand_36,336.9,S0259,2026-06-03,0
+P00688,Compact Bottle 687,Electronics,Brand_26,925.54,S0187,2024-06-10,1
+P00689,Classic Shirt 688,Home & Kitchen,Brand_26,3737.36,S0104,2024-11-13,0
+P00690,Classic Bottle 689,Sports,Brand_23,339.25,S0019,2024-07-02,0
+P00691,Eco Shirt 690,Fashion,Brand_75,949.26,S0188,2024-06-11,0
+P00692,Premium Headphones 691,Electronics,Brand_38,364.92,S0163,2025-02-25,0
+P00693,Smart Headphones 692,Books,Brand_29,627.01,S0265,2024-08-19,1
+P00694,Premium Bottle 693,Grocery,Brand_04,753.17,S0174,2026-05-24,1
+P00695,Classic Headphones 694,Home & Kitchen,Brand_32,1879.93,S0143,2024-09-05,0
+P00696,Classic Lamp 695,Fashion,Brand_07,821.34,S0199,2026-01-15,0
+P00697,Classic Headphones 696,Beauty,Brand_34,1294.41,S0225,2026-05-12,0
+P00698,Compact Shirt 697,Beauty,Brand_76,2100.3,S0179,2024-07-28,0
+P00699,Classic Speaker 698,Sports,Brand_40,1533.73,S0272,2025-02-06,1
+P00700,Eco Watch 699,Toys,Brand_16,2149.39,S0122,2026-04-22,0
+P00701,Compact Bottle 700,Beauty,Brand_64,1151.87,S0086,2025-07-06,1
+P00702,Pro Watch 701,Beauty,Brand_32,2039.57,S0178,2024-09-02,0
+P00703,Compact Headphones 702,Toys,Brand_46,986.82,S0158,2025-01-29,0
+P00704,Pro Cookware 703,Grocery,Brand_63,1497.15,S0227,2025-08-13,0
+P00705,Premium Watch 704,Home & Kitchen,Brand_84,520.42,S0052,2024-03-19,1
+P00706,Premium Shirt 705,Grocery,Brand_85,1226.82,S0196,2024-07-08,0
+P00707,Pro Cookware 706,Electronics,Brand_21,410.81,S0207,2026-04-28,0
+P00708,Compact Speaker 707,Toys,Brand_02,2487.57,S0147,2025-08-19,0
+P00709,Classic Backpack 708,Fashion,Brand_61,295.68,S0192,2024-01-30,1
+P00710,Smart Cookware 709,Toys,Brand_16,1834.24,S0021,2026-01-19,0
+P00711,Smart Mixer 710,Beauty,Brand_04,1156.44,S0133,2024-04-22,0
+P00712,Smart Backpack 711,Books,Brand_09,1616.42,S0089,2024-06-22,0
+P00713,Eco Backpack 712,Sports,Brand_84,443.52,S0238,2024-05-12,0
+P00714,Smart Lamp 713,Fashion,Brand_28,1477.39,S0069,2026-05-13,0
+P00715,Smart Bottle 714,Fashion,Brand_50,1204.52,S0190,2025-12-10,0
+P00716,Classic Cookware 715,Fashion,Brand_22,6001.76,S0169,2025-05-08,0
+P00717,Classic Backpack 716,Home & Kitchen,Brand_63,979.1,S0149,2025-11-10,0
+P00718,Classic Notebook 717,Electronics,Brand_01,1217.73,S0258,2025-07-19,0
+P00719,Eco Backpack 718,Home & Kitchen,Brand_26,452.4,S0048,2024-01-02,0
+P00720,Pro Backpack 719,Sports,Brand_05,1383.36,S0295,2026-02-02,0
+P00721,Pro Mixer 720,Toys,Brand_90,1895.09,S0153,2024-01-08,0
+P00722,Classic Lamp 721,Books,Brand_40,1593.99,S0161,2024-10-29,1
+P00723,Pro Cookware 722,Electronics,Brand_49,1201.07,S0287,2025-10-23,1
+P00724,Compact Bottle 723,Grocery,Brand_10,479.09,S0082,2024-09-28,0
+P00725,Classic Backpack 724,Electronics,Brand_90,1446.42,S0046,2025-10-13,0
+P00726,Compact Lamp 725,Sports,Brand_68,359.33,S0046,2026-03-14,1
+P00727,Compact Speaker 726,Grocery,Brand_55,372.88,S0102,2025-10-11,0
+P00728,Premium Notebook 727,Toys,Brand_54,601.33,S0229,2025-07-07,0
+P00729,Premium Mixer 728,Beauty,Brand_78,2212.31,S0254,2024-03-25,0
+P00730,Classic Headphones 729,Fashion,Brand_40,921.85,S0022,2025-10-21,0
+P00731,Compact Cookware 730,Electronics,Brand_11,1168.06,S0123,2025-10-15,0
+P00732,Classic Lamp 731,Grocery,Brand_41,436.19,S0179,2025-06-17,0
+P00733,Smart Shirt 732,Beauty,Brand_45,1479.78,S0116,2026-08-12,0
+P00734,Classic Watch 733,Sports,Brand_26,793.2,S0189,2026-05-12,0
+P00735,Premium Backpack 734,Books,Brand_83,2074.75,S0291,2025-03-18,0
+P00736,Eco Notebook 735,Sports,Brand_53,467.48,S0213,2025-05-04,0
+P00737,Compact Backpack 736,Sports,Brand_26,1253.32,S0158,2025-12-31,1
+P00738,Eco Bottle 737,Fashion,Brand_44,704.34,S0220,2025-12-24,0
+P00739,Eco Notebook 738,Sports,Brand_40,1152.16,S0169,2025-03-19,0
+P00740,Classic Backpack 739,Home & Kitchen,Brand_76,5374.79,S0017,2025-10-23,0
+P00741,Compact Mixer 740,Electronics,Brand_24,529.36,S0160,2024-08-28,0
+P00742,Premium Mixer 741,Books,Brand_56,1122.06,S0107,2024-03-09,0
+P00743,Classic Notebook 742,Electronics,Brand_39,1440.56,S0043,2025-12-12,1
+P00744,Compact Mixer 743,Electronics,Brand_05,737.93,S0033,2025-10-16,0
+P00745,Classic Lamp 744,Fashion,Brand_67,2901.64,S0242,2025-10-28,0
+P00746,Compact Mixer 745,Home & Kitchen,Brand_69,2941.68,S0184,2026-08-23,1
+P00747,Smart Notebook 746,Home & Kitchen,Brand_52,3535.82,S0238,2025-06-09,0
+P00748,Eco Lamp 747,Electronics,Brand_22,446.81,S0286,2024-12-17,1
+P00749,Smart Watch 748,Home & Kitchen,Brand_14,762.59,S0290,2025-04-05,0
+P00750,Smart Bottle 749,Sports,Brand_85,3507.75,S0254,2025-03-08,1
+P00751,Pro Mixer 750,Home & Kitchen,Brand_41,2166.05,S0167,2024-09-23,0
+P00752,Premium Bottle 751,Toys,Brand_39,576.53,S0031,2025-12-10,0
+P00753,Classic Watch 752,Home & Kitchen,Brand_61,2822.81,S0148,2026-03-11,1
+P00754,Premium Speaker 753,Grocery,Brand_61,2452.68,S0135,2026-09-02,0
+P00755,Eco Notebook 754,Grocery,Brand_13,1798.68,S0029,2024-07-13,0
+P00756,Smart Notebook 755,Electronics,Brand_18,651.3,S0216,2024-04-26,0
+P00757,Pro Bottle 756,Books,Brand_82,12754.87,S0156,2025-06-14,0
+P00758,Eco Mixer 757,Sports,Brand_64,1398.5,S0269,2024-11-03,0
+P00759,Premium Bottle 758,Beauty,Brand_87,2520.47,S0094,2024-06-23,0
+P00760,Classic Watch 759,Toys,Brand_39,1220.73,S0173,2024-02-21,0
+P00761,Classic Speaker 760,Toys,Brand_51,648.37,S0129,2025-12-21,1
+P00762,Classic Watch 761,Sports,Brand_20,2064.75,S0068,2025-01-03,0
+P00763,Compact Notebook 762,Toys,Brand_19,936.08,S0124,2026-10-01,0
+P00764,Eco Mixer 763,Electronics,Brand_15,5345.48,S0005,2024-08-19,0
+P00765,Compact Bottle 764,Beauty,Brand_05,2081.9,S0172,2026-08-08,0
+P00766,Classic Mixer 765,Beauty,Brand_21,572.92,S0216,2025-06-24,0
+P00767,Classic Backpack 766,Sports,Brand_17,1920.99,S0216,2025-02-26,0
+P00768,Eco Bottle 767,Toys,Brand_78,2002.77,S0018,2025-06-18,1
+P00769,Premium Backpack 768,Sports,Brand_66,2106.61,S0091,2026-07-15,0
+P00770,Compact Shirt 769,Fashion,Brand_44,2511.25,S0051,2024-07-27,0
+P00771,Eco Headphones 770,Toys,Brand_69,1421.81,S0206,2025-06-28,0
+P00772,Compact Headphones 771,Beauty,Brand_70,1732.53,S0122,2025-12-06,0
+P00773,Compact Lamp 772,Books,Brand_68,989.64,S0264,2026-09-16,1
+P00774,Eco Bottle 773,Sports,Brand_74,658.25,S0277,2026-09-03,0
+P00775,Classic Notebook 774,Electronics,Brand_45,700.35,S0219,2026-02-08,1
+P00776,Classic Shirt 775,Books,Brand_12,906.7,S0093,2024-03-22,0
+P00777,Compact Lamp 776,Home & Kitchen,Brand_04,971.29,S0042,2026-09-07,1
+P00778,Smart Speaker 777,Electronics,Brand_67,1193.21,S0240,2025-04-18,0
+P00779,Smart Shirt 778,Grocery,Brand_69,2456.34,S0294,2024-03-13,0
+P00780,Smart Shirt 779,Electronics,Brand_18,1116.84,S0050,2024-09-15,0
+P00781,Classic Lamp 780,Books,Brand_71,1087.82,S0118,2024-08-28,1
+P00782,Premium Backpack 781,Sports,Brand_32,1022.19,S0049,2026-05-26,0
+P00783,Pro Backpack 782,Electronics,Brand_20,1051.1,S0225,2025-12-17,1
+P00784,Premium Lamp 783,Beauty,Brand_41,3593.62,S0109,2024-09-20,0
+P00785,Classic Lamp 784,Toys,Brand_74,2895.49,S0198,2026-05-06,0
+P00786,Classic Lamp 785,Beauty,Brand_33,1156.27,S0157,2026-03-10,0
+P00787,Pro Backpack 786,Electronics,Brand_87,569.67,S0006,2024-01-16,0
+P00788,Smart Lamp 787,Toys,Brand_70,1684.72,S0039,2025-12-07,0
+P00789,Pro Backpack 788,Books,Brand_80,1006.74,S0052,2024-10-14,0
+P00790,Premium Bottle 789,Grocery,Brand_31,914.01,S0201,2024-04-18,0
+P00791,Classic Notebook 790,Home & Kitchen,Brand_87,2182.13,S0001,2024-05-02,1
+P00792,Pro Cookware 791,Beauty,Brand_41,2718.46,S0289,2024-10-19,0
+P00793,Smart Cookware 792,Toys,Brand_38,432.18,S0269,2025-08-23,1
+P00794,Pro Notebook 793,Beauty,Brand_74,2379.89,S0147,2025-03-21,0
+P00795,Smart Cookware 794,Electronics,Brand_15,973.78,S0051,2026-09-08,0
+P00796,Pro Mixer 795,Grocery,Brand_39,1088.34,S0231,2024-09-06,0
+P00797,Compact Backpack 796,Home & Kitchen,Brand_53,661.41,S0100,2025-09-03,0
+P00798,Pro Backpack 797,Sports,Brand_86,440.95,S0044,2025-08-15,0
+P00799,Eco Cookware 798,Toys,Brand_48,2197.08,S0246,2024-06-09,0
+P00800,Classic Shirt 799,Grocery,Brand_19,913.79,S0145,2025-03-21,0
+P00801,Premium Notebook 800,Home & Kitchen,Brand_43,1502.82,S0014,2025-06-18,0
+P00802,Eco Cookware 801,Sports,Brand_65,202.39,S0262,2025-11-06,0
+P00803,Smart Speaker 802,Grocery,Brand_26,4073.49,S0070,2025-07-14,1
+P00804,Eco Backpack 803,Fashion,Brand_23,500.07,S0003,2024-03-16,0
+P00805,Smart Watch 804,Fashion,Brand_33,1199.26,S0159,2026-08-17,0
+P00806,Eco Watch 805,Grocery,Brand_31,2540.99,S0062,2025-06-02,1
+P00807,Smart Backpack 806,Electronics,Brand_56,1234.22,S0067,2025-03-04,0
+P00808,Pro Shirt 807,Electronics,Brand_29,645.93,S0293,2024-11-11,0
+P00809,Classic Cookware 808,Electronics,Brand_09,1207.6,S0044,2025-03-10,0
+P00810,Eco Headphones 809,Home & Kitchen,Brand_72,1083.64,S0293,2025-07-26,1
+P00811,Smart Notebook 810,Electronics,Brand_90,3456.56,S0197,2024-10-18,1
+P00812,Premium Cookware 811,Books,Brand_40,1659.94,S0015,2026-10-10,1
+P00813,Classic Notebook 812,Fashion,Brand_90,785.28,S0234,2025-10-13,1
+P00814,Eco Speaker 813,Books,Brand_61,3361.93,S0269,2024-05-22,0
+P00815,Premium Headphones 814,Books,Brand_49,591.93,S0262,2024-12-13,0
+P00816,Premium Bottle 815,Books,Brand_84,422.39,S0137,2024-09-28,0
+P00817,Pro Lamp 816,Fashion,Brand_87,708.4,S0006,2024-11-19,0
+P00818,Smart Backpack 817,Toys,Brand_81,3727.84,S0214,2024-08-03,0
+P00819,Classic Mixer 818,Electronics,Brand_69,785.37,S0122,2024-04-24,0
+P00820,Pro Lamp 819,Toys,Brand_33,2289.31,S0117,2025-06-19,0
+P00821,Eco Mixer 820,Sports,Brand_22,1329.75,S0123,2026-07-13,0
+P00822,Eco Bottle 821,Grocery,Brand_36,5564.72,S0244,2024-02-26,0
+P00823,Compact Cookware 822,Grocery,Brand_76,1623.53,S0081,2025-12-29,0
+P00824,Smart Notebook 823,Home & Kitchen,Brand_09,3180.11,S0182,2026-07-11,0
+P00825,Classic Speaker 824,Sports,Brand_43,664.49,S0259,2025-05-21,0
+P00826,Pro Backpack 825,Books,Brand_67,728.11,S0129,2026-02-24,0
+P00827,Classic Bottle 826,Home & Kitchen,Brand_67,777.13,S0193,2026-01-04,0
+P00828,Compact Mixer 827,Home & Kitchen,Brand_89,2500.07,S0232,2026-07-14,0
+P00829,Classic Headphones 828,Books,Brand_11,1100.09,S0270,2024-02-18,0
+P00830,Smart Notebook 829,Home & Kitchen,Brand_72,2920.4,S0067,2024-01-01,1
+P00831,Pro Cookware 830,Toys,Brand_09,823.55,S0220,2025-03-19,1
+P00832,Classic Cookware 831,Sports,Brand_80,2492.11,S0056,2025-07-01,1
+P00833,Smart Lamp 832,Sports,Brand_01,1494.23,S0128,2026-09-14,0
+P00834,Premium Shirt 833,Books,Brand_90,951.76,S0227,2024-08-09,0
+P00835,Classic Shirt 834,Home & Kitchen,Brand_51,2384.32,S0032,2024-03-12,0
+P00836,Eco Cookware 835,Fashion,Brand_29,508.43,S0132,2026-09-01,0
+P00837,Premium Bottle 836,Grocery,Brand_87,595.67,S0155,2024-09-25,1
+P00838,Compact Backpack 837,Toys,Brand_63,1085.86,S0153,2026-02-03,1
+P00839,Compact Speaker 838,Sports,Brand_86,2627.01,S0189,2024-01-22,0
+P00840,Classic Watch 839,Home & Kitchen,Brand_64,1428.33,S0165,2024-08-14,0
+P00841,Pro Backpack 840,Toys,Brand_15,721.04,S0080,2024-07-09,0
+P00842,Eco Headphones 841,Electronics,Brand_12,1856.05,S0182,2024-06-08,0
+P00843,Compact Notebook 842,Sports,Brand_60,1183.71,S0018,2024-02-09,0
+P00844,Pro Shirt 843,Sports,Brand_18,1275.49,S0116,2026-05-03,0
+P00845,Pro Notebook 844,Fashion,Brand_80,668.39,S0052,2025-04-30,0
+P00846,Compact Headphones 845,Grocery,Brand_85,518.85,S0155,2024-06-28,0
+P00847,Premium Shirt 846,Fashion,Brand_39,694.84,S0240,2026-06-22,0
+P00848,Premium Headphones 847,Sports,Brand_19,649.62,S0296,2025-04-11,0
+P00849,Smart Notebook 848,Books,Brand_48,515.63,S0117,2024-12-24,1
+P00850,Premium Headphones 849,Grocery,Brand_50,1313.97,S0200,2024-08-03,1
+P00851,Smart Cookware 850,Fashion,Brand_33,853.49,S0278,2025-02-21,0
+P00852,Classic Lamp 851,Grocery,Brand_77,2591.34,S0008,2025-09-11,1
+P00853,Smart Notebook 852,Toys,Brand_29,1239.93,S0141,2025-06-27,0
+P00854,Premium Notebook 853,Beauty,Brand_25,2448.02,S0279,2024-12-09,1
+P00855,Premium Watch 854,Toys,Brand_47,1091.7,S0027,2025-04-15,1
+P00856,Smart Backpack 855,Grocery,Brand_34,567.49,S0075,2026-08-22,0
+P00857,Premium Bottle 856,Fashion,Brand_45,717.12,S0199,2025-11-27,1
+P00858,Classic Watch 857,Beauty,Brand_48,667.32,S0275,2025-07-04,0
+P00859,Premium Cookware 858,Home & Kitchen,Brand_83,247.75,S0228,2024-02-19,0
+P00860,Pro Headphones 859,Beauty,Brand_54,2092.74,S0016,2026-03-17,0
+P00861,Classic Watch 860,Books,Brand_24,901.49,S0286,2024-09-10,0
+P00862,Smart Lamp 861,Grocery,Brand_01,3137.82,S0055,2026-09-18,0
+P00863,Premium Bottle 862,Sports,Brand_60,2277.54,S0083,2024-05-29,0
+P00864,Smart Notebook 863,Grocery,Brand_27,285.45,S0274,2026-05-24,0
+P00865,Pro Bottle 864,Sports,Brand_26,929.89,S0110,2024-07-16,0
+P00866,Smart Mixer 865,Toys,Brand_57,774.2,S0279,2026-06-16,0
+P00867,Eco Shirt 866,Toys,Brand_33,2966.95,S0092,2024-02-15,0
+P00868,Eco Backpack 867,Beauty,Brand_41,1014.62,S0215,2024-04-22,0
+P00869,Pro Backpack 868,Books,Brand_79,3286.52,S0104,2025-08-15,0
+P00870,Eco Mixer 869,Grocery,Brand_18,1684.12,S0275,2026-06-27,1
+P00871,Smart Speaker 870,Grocery,Brand_55,1043.48,S0197,2025-08-20,0
+P00872,Eco Speaker 871,Home & Kitchen,Brand_08,973.34,S0188,2025-12-07,0
+P00873,Premium Cookware 872,Fashion,Brand_18,4134.5,S0225,2025-10-16,0
+P00874,Classic Backpack 873,Fashion,Brand_79,840.98,S0066,2024-04-21,0
+P00875,Eco Backpack 874,Fashion,Brand_29,4143.16,S0202,2026-02-26,0
+P00876,Eco Watch 875,Sports,Brand_21,4838.07,S0228,2024-05-12,0
+P00877,Pro Backpack 876,Books,Brand_44,1151.97,S0124,2024-03-30,0
+P00878,Pro Bottle 877,Beauty,Brand_71,2402.63,S0294,2024-06-13,0
+P00879,Smart Bottle 878,Toys,Brand_26,883.63,S0109,2024-07-10,0
+P00880,Smart Watch 879,Grocery,Brand_70,833.79,S0243,2026-09-30,1
+P00881,Smart Speaker 880,Books,Brand_43,1233.83,S0257,2024-10-06,0
+P00882,Premium Mixer 881,Grocery,Brand_15,485.78,S0146,2024-10-15,0
+P00883,Premium Speaker 882,Home & Kitchen,Brand_42,736.82,S0142,2024-10-20,0
+P00884,Pro Mixer 883,Grocery,Brand_28,4023.82,S0281,2026-04-03,1
+P00885,Smart Lamp 884,Toys,Brand_33,2827.99,S0046,2025-12-26,0
+P00886,Eco Notebook 885,Grocery,Brand_69,556.78,S0147,2025-09-17,0
+P00887,Classic Backpack 886,Home & Kitchen,Brand_84,1755.28,S0115,2025-02-06,0
+P00888,Smart Shirt 887,Beauty,Brand_18,663.26,S0216,2025-06-12,0
+P00889,Premium Backpack 888,Books,Brand_66,1459.73,S0028,2024-05-10,0
+P00890,Classic Shirt 889,Grocery,Brand_55,1168.75,S0130,2025-04-28,1
+P00891,Pro Backpack 890,Electronics,Brand_35,1541.39,S0186,2025-03-12,0
+P00892,Compact Shirt 891,Home & Kitchen,Brand_88,2124.6,S0052,2026-06-06,1
+P00893,Smart Notebook 892,Sports,Brand_49,772.17,S0017,2026-01-01,0
+P00894,Eco Mixer 893,Books,Brand_40,1428.39,S0066,2026-01-25,1
+P00895,Premium Bottle 894,Electronics,Brand_22,862.97,S0097,2026-05-15,1
+P00896,Classic Bottle 895,Fashion,Brand_71,679.02,S0098,2025-09-06,0
+P00897,Pro Watch 896,Sports,Brand_73,665.83,S0258,2025-01-26,0
+P00898,Smart Notebook 897,Home & Kitchen,Brand_40,2595.08,S0093,2026-02-14,0
+P00899,Eco Mixer 898,Grocery,Brand_24,3548.16,S0148,2026-01-12,0
+P00900,Premium Backpack 899,Books,Brand_75,1925.63,S0215,2024-09-10,1
+P00901,Classic Speaker 900,Electronics,Brand_69,1379.92,S0028,2025-06-13,1
+P00902,Smart Bottle 901,Sports,Brand_88,3337.3,S0095,2025-03-24,0
+P00903,Premium Bottle 902,Electronics,Brand_62,917.26,S0023,2025-08-08,0
+P00904,Premium Speaker 903,Home & Kitchen,Brand_30,2302.22,S0127,2026-03-01,0
+P00905,Compact Lamp 904,Grocery,Brand_32,1382.21,S0097,2024-08-05,1
+P00906,Classic Lamp 905,Sports,Brand_72,1371.43,S0080,2025-02-15,1
+P00907,Smart Shirt 906,Toys,Brand_25,2007.49,S0218,2024-01-05,0
+P00908,Smart Headphones 907,Electronics,Brand_56,865.21,S0102,2026-02-25,0
+P00909,Eco Cookware 908,Beauty,Brand_55,2104.89,S0297,2025-02-08,0
+P00910,Compact Mixer 909,Beauty,Brand_22,1167.75,S0256,2026-04-14,0
+P00911,Compact Shirt 910,Sports,Brand_84,794.18,S0129,2024-11-17,0
+P00912,Pro Shirt 911,Grocery,Brand_02,1187.58,S0234,2026-09-03,0
+P00913,Eco Speaker 912,Toys,Brand_22,1681.4,S0147,2026-09-13,1
+P00914,Classic Speaker 913,Home & Kitchen,Brand_19,4060.29,S0153,2024-02-01,0
+P00915,Smart Notebook 914,Toys,Brand_79,1266.35,S0229,2024-03-08,0
+P00916,Classic Headphones 915,Grocery,Brand_22,1164.8,S0265,2024-09-10,1
+P00917,Classic Lamp 916,Books,Brand_05,1398.74,S0196,2026-07-01,0
+P00918,Smart Shirt 917,Home & Kitchen,Brand_05,2866.75,S0188,2025-01-04,1
+P00919,Classic Headphones 918,Sports,Brand_88,331.04,S0137,2026-03-16,1
+P00920,Compact Shirt 919,Fashion,Brand_20,450.26,S0159,2024-07-06,1
+P00921,Eco Cookware 920,Electronics,Brand_78,1482.61,S0092,2026-10-13,0
+P00922,Smart Mixer 921,Books,Brand_79,1551.02,S0073,2024-07-16,0
+P00923,Compact Watch 922,Home & Kitchen,Brand_62,581.2,S0149,2026-06-27,1
+P00924,Smart Bottle 923,Home & Kitchen,Brand_72,756.48,S0099,2026-01-07,0
+P00925,Eco Lamp 924,Fashion,Brand_11,588.41,S0233,2025-12-11,0
+P00926,Compact Shirt 925,Sports,Brand_42,2900.43,S0009,2026-05-03,0
+P00927,Smart Mixer 926,Home & Kitchen,Brand_39,2319.3,S0195,2024-04-19,1
+P00928,Premium Headphones 927,Beauty,Brand_62,1355.55,S0037,2026-06-29,0
+P00929,Compact Watch 928,Fashion,Brand_68,2243.35,S0070,2024-01-28,0
+P00930,Pro Mixer 929,Beauty,Brand_48,4197.79,S0188,2025-07-06,0
+P00931,Compact Shirt 930,Books,Brand_07,3363.46,S0108,2025-08-26,0
+P00932,Classic Bottle 931,Home & Kitchen,Brand_90,1197.82,S0296,2024-08-03,0
+P00933,Classic Mixer 932,Grocery,Brand_38,468.1,S0110,2025-09-22,0
+P00934,Premium Cookware 933,Sports,Brand_22,1766.12,S0165,2024-01-30,1
+P00935,Premium Watch 934,Grocery,Brand_12,1142.04,S0210,2025-05-19,0
+P00936,Eco Bottle 935,Electronics,Brand_02,404.52,S0202,2025-11-24,0
+P00937,Smart Speaker 936,Home & Kitchen,Brand_25,634.11,S0007,2024-12-28,1
+P00938,Premium Cookware 937,Books,Brand_60,1592.27,S0044,2024-09-15,1
+P00939,Eco Cookware 938,Grocery,Brand_60,2611.0,S0294,2026-01-10,0
+P00940,Premium Notebook 939,Toys,Brand_65,1103.45,S0191,2025-01-04,0
+P00941,Eco Shirt 940,Grocery,Brand_47,590.66,S0273,2026-02-25,0
+P00942,Smart Notebook 941,Grocery,Brand_76,1707.3,S0055,2026-02-05,0
+P00943,Premium Bottle 942,Electronics,Brand_61,1672.94,S0240,2025-03-18,0
+P00944,Premium Headphones 943,Electronics,Brand_32,1880.11,S0116,2026-05-20,1
+P00945,Classic Backpack 944,Home & Kitchen,Brand_76,2364.48,S0020,2025-12-19,0
+P00946,Premium Bottle 945,Sports,Brand_89,1395.63,S0216,2025-05-28,0
+P00947,Smart Watch 946,Toys,Brand_19,929.96,S0155,2024-04-13,0
+P00948,Premium Headphones 947,Grocery,Brand_60,1165.91,S0163,2024-09-05,0
+P00949,Classic Cookware 948,Beauty,Brand_09,1466.91,S0120,2026-07-13,0
+P00950,Pro Cookware 949,Beauty,Brand_04,913.83,S0005,2024-05-13,0
+P00951,Classic Bottle 950,Home & Kitchen,Brand_06,704.84,S0230,2024-01-14,1
+P00952,Pro Headphones 951,Toys,Brand_85,1344.03,S0238,2025-12-24,0
+P00953,Premium Speaker 952,Toys,Brand_15,2724.33,S0254,2024-12-11,0
+P00954,Pro Headphones 953,Electronics,Brand_85,3823.33,S0190,2025-10-28,0
+P00955,Eco Shirt 954,Toys,Brand_58,1571.96,S0046,2024-08-18,0
+P00956,Smart Bottle 955,Toys,Brand_16,1520.39,S0236,2025-06-27,0
+P00957,Smart Bottle 956,Beauty,Brand_43,1599.96,S0224,2024-10-23,1
+P00958,Classic Watch 957,Electronics,Brand_70,1534.38,S0082,2025-11-07,0
+P00959,Classic Shirt 958,Home & Kitchen,Brand_38,1891.7,S0062,2024-05-22,0
+P00960,Pro Headphones 959,Beauty,Brand_87,369.65,S0192,2024-05-03,1
+P00961,Eco Speaker 960,Fashion,Brand_53,505.57,S0196,2026-01-04,0
+P00962,Smart Headphones 961,Books,Brand_67,535.79,S0003,2026-07-18,0
+P00963,Classic Backpack 962,Fashion,Brand_25,337.33,S0025,2024-05-06,0
+P00964,Premium Bottle 963,Beauty,Brand_46,1974.01,S0062,2025-07-07,1
+P00965,Classic Bottle 964,Toys,Brand_85,1262.38,S0081,2025-02-09,0
+P00966,Smart Shirt 965,Home & Kitchen,Brand_06,575.81,S0079,2025-03-10,0
+P00967,Compact Bottle 966,Electronics,Brand_40,1160.42,S0220,2026-08-11,0
+P00968,Compact Bottle 967,Grocery,Brand_02,2633.68,S0243,2026-07-01,0
+P00969,Classic Watch 968,Electronics,Brand_87,1236.35,S0023,2025-06-13,0
+P00970,Eco Notebook 969,Toys,Brand_53,2997.77,S0203,2025-04-29,0
+P00971,Eco Headphones 970,Home & Kitchen,Brand_09,2861.19,S0117,2025-01-07,0
+P00972,Pro Notebook 971,Electronics,Brand_68,1674.55,S0165,2026-11-16,0
+P00973,Compact Bottle 972,Sports,Brand_59,1658.3,S0142,2025-04-30,0
+P00974,Pro Headphones 973,Home & Kitchen,Brand_19,1878.54,S0232,2025-09-14,1
+P00975,Classic Speaker 974,Electronics,Brand_45,975.56,S0066,2026-09-06,0
+P00976,Pro Mixer 975,Fashion,Brand_17,1093.95,S0090,2024-11-28,1
+P00977,Eco Speaker 976,Home & Kitchen,Brand_34,1050.78,S0032,2025-01-18,0
+P00978,Pro Watch 977,Home & Kitchen,Brand_04,1630.97,S0112,2024-01-09,0
+P00979,Premium Cookware 978,Toys,Brand_54,968.83,S0162,2025-02-07,1
+P00980,Eco Mixer 979,Sports,Brand_70,916.88,S0016,2026-03-30,0
+P00981,Compact Cookware 980,Fashion,Brand_54,1053.45,S0217,2024-10-27,1
+P00982,Eco Cookware 981,Fashion,Brand_31,1478.52,S0185,2026-10-20,0
+P00983,Smart Bottle 982,Electronics,Brand_02,3126.9,S0166,2025-06-28,0
+P00984,Pro Speaker 983,Beauty,Brand_30,1895.54,S0041,2024-04-11,1
+P00985,Classic Speaker 984,Home & Kitchen,Brand_64,643.93,S0147,2026-06-16,0
+P00986,Smart Notebook 985,Books,Brand_38,852.03,S0208,2025-03-27,1
+P00987,Classic Watch 986,Beauty,Brand_70,535.95,S0265,2026-11-02,0
+P00988,Eco Cookware 987,Books,Brand_34,3493.87,S0257,2026-05-27,0
+P00989,Pro Shirt 988,Electronics,Brand_43,898.43,S0143,2026-03-25,0
+P00990,Smart Notebook 989,Fashion,Brand_28,734.11,S0045,2025-04-30,0
+P00991,Smart Notebook 990,Books,Brand_71,1025.39,S0280,2025-07-10,0
+P00992,Compact Cookware 991,Toys,Brand_11,1110.72,S0054,2026-05-20,0
+P00993,Smart Watch 992,Beauty,Brand_02,453.78,S0271,2024-12-14,0
+P00994,Smart Headphones 993,Sports,Brand_47,698.29,S0284,2025-08-19,1
+P00995,Compact Mixer 994,Toys,Brand_74,2180.43,S0278,2024-02-27,0
+P00996,Eco Speaker 995,Books,Brand_65,486.55,S0267,2024-07-31,1
+P00997,Smart Cookware 996,Sports,Brand_11,1287.91,S0162,2026-04-10,0
+P00998,Smart Cookware 997,Grocery,Brand_25,491.94,S0040,2026-10-08,1
+P00999,Classic Headphones 998,Toys,Brand_37,3926.01,S0256,2024-07-01,0
+P01000,Premium Speaker 999,Fashion,Brand_10,991.73,S0254,2024-01-31,0
+P01001,Smart Mixer 1000,Sports,Brand_63,527.74,S0149,2024-02-03,0
+P01002,Compact Notebook 1001,Toys,Brand_06,1858.61,S0038,2024-08-10,0
+P01003,Classic Watch 1002,Electronics,Brand_32,2041.49,S0242,2026-04-19,1
+P01004,Eco Shirt 1003,Fashion,Brand_09,637.25,S0272,2026-07-21,0
+P01005,Smart Mixer 1004,Home & Kitchen,Brand_28,1144.52,S0232,2024-10-15,0
+P01006,Eco Speaker 1005,Home & Kitchen,Brand_54,2006.91,S0165,2024-06-28,1
+P01007,Classic Lamp 1006,Sports,Brand_19,1597.66,S0031,2026-02-03,0
+P01008,Eco Bottle 1007,Toys,Brand_38,2270.63,S0124,2024-12-03,0
+P01009,Eco Shirt 1008,Electronics,Brand_78,1970.83,S0199,2025-01-14,0
+P01010,Eco Cookware 1009,Toys,Brand_30,2280.4,S0136,2024-08-28,1
+P01011,Classic Backpack 1010,Home & Kitchen,Brand_18,2624.45,S0086,2025-04-10,1
+P01012,Smart Headphones 1011,Sports,Brand_63,1896.81,S0051,2026-02-28,1
+P01013,Premium Mixer 1012,Sports,Brand_80,1820.25,S0083,2026-10-18,0
+P01014,Classic Headphones 1013,Grocery,Brand_50,1668.29,S0256,2026-04-30,0
+P01015,Classic Shirt 1014,Books,Brand_04,861.52,S0051,2026-01-10,1
+P01016,Compact Speaker 1015,Sports,Brand_25,670.27,S0209,2024-08-27,1
+P01017,Smart Bottle 1016,Beauty,Brand_07,4556.57,S0003,2024-08-30,1
+P01018,Smart Speaker 1017,Books,Brand_72,519.62,S0246,2025-10-02,0
+P01019,Pro Backpack 1018,Toys,Brand_88,1689.99,S0075,2026-11-07,0
+P01020,Eco Mixer 1019,Toys,Brand_46,1071.35,S0143,2024-03-11,0
+P01021,Smart Backpack 1020,Electronics,Brand_57,1632.96,S0201,2025-11-11,0
+P01022,Smart Speaker 1021,Fashion,Brand_51,2805.29,S0091,2025-07-12,0
+P01023,Compact Bottle 1022,Grocery,Brand_29,560.14,S0259,2024-01-14,0
+P01024,Eco Mixer 1023,Beauty,Brand_25,1127.45,S0106,2025-06-10,0
+P01025,Classic Cookware 1024,Sports,Brand_60,960.42,S0040,2026-01-18,0
+P01026,Smart Speaker 1025,Home & Kitchen,Brand_48,1247.86,S0100,2024-02-02,0
+P01027,Smart Backpack 1026,Toys,Brand_47,1814.03,S0226,2024-05-15,0
+P01028,Premium Backpack 1027,Books,Brand_64,1237.61,S0266,2025-08-05,1
+P01029,Smart Backpack 1028,Books,Brand_70,1120.33,S0095,2025-07-10,0
+P01030,Premium Shirt 1029,Home & Kitchen,Brand_75,700.36,S0049,2025-08-09,0
+P01031,Eco Headphones 1030,Books,Brand_61,2330.89,S0034,2025-08-16,0
+P01032,Pro Cookware 1031,Electronics,Brand_01,2230.43,S0053,2024-02-11,0
+P01033,Eco Cookware 1032,Electronics,Brand_20,338.8,S0245,2024-11-26,0
+P01034,Smart Notebook 1033,Beauty,Brand_70,897.12,S0190,2024-02-05,0
+P01035,Eco Shirt 1034,Electronics,Brand_41,715.99,S0181,2024-02-16,0
+P01036,Pro Mixer 1035,Beauty,Brand_84,1229.59,S0153,2026-05-28,0
+P01037,Compact Bottle 1036,Electronics,Brand_82,2663.58,S0084,2024-10-31,1
+P01038,Premium Bottle 1037,Electronics,Brand_20,2549.35,S0042,2024-04-07,0
+P01039,Premium Cookware 1038,Fashion,Brand_36,719.11,S0134,2024-10-10,1
+P01040,Smart Speaker 1039,Fashion,Brand_12,703.14,S0041,2025-05-08,0
+P01041,Compact Shirt 1040,Sports,Brand_27,2586.34,S0298,2025-07-30,0
+P01042,Classic Notebook 1041,Books,Brand_20,1641.07,S0237,2024-11-13,0
+P01043,Compact Notebook 1042,Toys,Brand_35,1517.71,S0098,2025-06-28,0
+P01044,Smart Watch 1043,Grocery,Brand_65,635.14,S0120,2024-10-27,0
+P01045,Smart Watch 1044,Toys,Brand_28,1757.41,S0061,2026-05-01,0
+P01046,Classic Cookware 1045,Books,Brand_39,574.81,S0300,2025-03-27,0
+P01047,Eco Mixer 1046,Home & Kitchen,Brand_07,2848.46,S0138,2024-04-08,0
+P01048,Classic Speaker 1047,Beauty,Brand_81,6356.76,S0105,2024-06-09,0
+P01049,Classic Lamp 1048,Books,Brand_60,1116.95,S0279,2024-02-09,0
+P01050,Smart Mixer 1049,Books,Brand_67,1370.19,S0221,2025-01-14,1
+P01051,Premium Notebook 1050,Beauty,Brand_25,1855.4,S0073,2025-11-22,0
+P01052,Pro Lamp 1051,Fashion,Brand_38,1054.53,S0166,2026-07-06,0
+P01053,Compact Headphones 1052,Home & Kitchen,Brand_17,1164.21,S0171,2025-11-29,0
+P01054,Compact Lamp 1053,Home & Kitchen,Brand_40,1093.15,S0010,2026-10-27,0
+P01055,Compact Backpack 1054,Beauty,Brand_13,1629.68,S0275,2025-10-20,1
+P01056,Pro Cookware 1055,Home & Kitchen,Brand_45,909.3,S0190,2025-01-11,0
+P01057,Eco Bottle 1056,Toys,Brand_35,181.0,S0051,2026-11-13,0
+P01058,Classic Cookware 1057,Books,Brand_56,432.17,S0175,2026-08-27,0
+P01059,Eco Lamp 1058,Home & Kitchen,Brand_66,2538.77,S0263,2026-09-14,0
+P01060,Eco Mixer 1059,Grocery,Brand_24,1632.42,S0064,2024-06-26,0
+P01061,Premium Bottle 1060,Beauty,Brand_57,449.6,S0163,2026-10-13,1
+P01062,Compact Speaker 1061,Toys,Brand_65,1399.19,S0001,2026-06-28,0
+P01063,Classic Backpack 1062,Electronics,Brand_88,3848.98,S0027,2024-09-13,0
+P01064,Premium Headphones 1063,Beauty,Brand_23,2354.9,S0151,2024-06-24,1
+P01065,Classic Headphones 1064,Sports,Brand_48,371.0,S0092,2024-05-09,1
+P01066,Eco Speaker 1065,Fashion,Brand_46,731.32,S0173,2024-01-09,0
+P01067,Pro Speaker 1066,Home & Kitchen,Brand_37,2623.48,S0238,2025-12-10,0
+P01068,Smart Watch 1067,Toys,Brand_05,3094.09,S0148,2025-03-06,0
+P01069,Premium Speaker 1068,Books,Brand_48,2299.43,S0237,2024-01-01,1
+P01070,Premium Notebook 1069,Home & Kitchen,Brand_30,1161.04,S0243,2025-04-13,0
+P01071,Eco Notebook 1070,Grocery,Brand_57,914.92,S0144,2024-02-16,1
+P01072,Pro Mixer 1071,Books,Brand_27,1327.48,S0187,2024-07-05,0
+P01073,Eco Shirt 1072,Fashion,Brand_62,2810.94,S0065,2025-04-01,0
+P01074,Pro Backpack 1073,Grocery,Brand_34,951.76,S0279,2024-03-26,0
+P01075,Eco Speaker 1074,Home & Kitchen,Brand_03,518.69,S0236,2025-09-16,0
+P01076,Classic Backpack 1075,Toys,Brand_86,1708.63,S0049,2024-03-04,1
+P01077,Classic Mixer 1076,Grocery,Brand_01,351.06,S0081,2026-08-17,0
+P01078,Pro Notebook 1077,Electronics,Brand_18,719.87,S0182,2025-04-19,0
+P01079,Eco Speaker 1078,Beauty,Brand_39,2105.04,S0106,2025-03-20,1
+P01080,Eco Bottle 1079,Fashion,Brand_05,2007.17,S0042,2026-06-05,0
+P01081,Eco Mixer 1080,Books,Brand_77,1878.17,S0091,2024-04-07,0
+P01082,Pro Bottle 1081,Books,Brand_38,1014.02,S0274,2024-07-04,0
+P01083,Eco Cookware 1082,Home & Kitchen,Brand_81,2211.04,S0046,2025-03-17,0
+P01084,Classic Notebook 1083,Toys,Brand_37,246.36,S0126,2024-10-03,1
+P01085,Compact Bottle 1084,Home & Kitchen,Brand_08,1062.75,S0137,2026-02-03,0
+P01086,Smart Mixer 1085,Electronics,Brand_82,3507.83,S0029,2025-03-30,0
+P01087,Compact Notebook 1086,Books,Brand_64,1700.35,S0187,2026-01-29,1
+P01088,Compact Speaker 1087,Beauty,Brand_36,773.55,S0149,2026-08-30,1
+P01089,Classic Headphones 1088,Fashion,Brand_13,946.51,S0063,2026-07-17,1
+P01090,Smart Shirt 1089,Books,Brand_12,462.07,S0032,2025-03-21,0
+P01091,Premium Watch 1090,Books,Brand_26,580.93,S0120,2025-05-15,0
+P01092,Compact Speaker 1091,Grocery,Brand_75,1236.46,S0196,2026-03-02,0
+P01093,Pro Headphones 1092,Books,Brand_63,407.58,S0160,2026-02-17,0
+P01094,Classic Cookware 1093,Sports,Brand_37,904.57,S0056,2024-08-18,0
+P01095,Smart Mixer 1094,Home & Kitchen,Brand_09,1257.13,S0074,2026-08-24,0
+P01096,Classic Mixer 1095,Fashion,Brand_41,665.05,S0170,2026-11-13,0
+P01097,Eco Headphones 1096,Fashion,Brand_04,1325.28,S0081,2026-08-15,1
+P01098,Eco Lamp 1097,Sports,Brand_82,1422.87,S0255,2026-05-10,0
+P01099,Premium Lamp 1098,Toys,Brand_41,922.05,S0163,2026-07-17,0
+P01100,Pro Headphones 1099,Books,Brand_02,825.73,S0102,2026-01-27,0
+P01101,Compact Backpack 1100,Beauty,Brand_16,666.12,S0234,2024-02-14,0
+P01102,Premium Bottle 1101,Toys,Brand_64,1955.89,S0037,2025-06-04,0
+P01103,Premium Speaker 1102,Home & Kitchen,Brand_81,2007.36,S0189,2026-02-27,0
+P01104,Eco Bottle 1103,Books,Brand_10,648.66,S0068,2025-10-19,0
+P01105,Classic Bottle 1104,Home & Kitchen,Brand_40,2284.02,S0238,2024-09-17,0
+P01106,Classic Backpack 1105,Books,Brand_13,2431.23,S0133,2024-07-02,0
+P01107,Classic Headphones 1106,Beauty,Brand_59,2340.75,S0249,2024-09-17,0
+P01108,Smart Headphones 1107,Home & Kitchen,Brand_53,6567.21,S0256,2026-02-07,1
+P01109,Compact Shirt 1108,Toys,Brand_43,1831.99,S0197,2025-10-12,0
+P01110,Classic Headphones 1109,Beauty,Brand_86,1261.57,S0100,2024-03-22,0
+P01111,Smart Backpack 1110,Beauty,Brand_73,707.02,S0255,2024-01-12,0
+P01112,Smart Mixer 1111,Toys,Brand_05,601.76,S0080,2026-05-08,0
+P01113,Premium Lamp 1112,Books,Brand_12,1129.2,S0134,2024-09-19,0
+P01114,Pro Cookware 1113,Beauty,Brand_34,3462.96,S0019,2025-10-13,0
+P01115,Compact Lamp 1114,Books,Brand_34,1782.88,S0131,2025-09-29,0
+P01116,Eco Mixer 1115,Electronics,Brand_74,380.0,S0175,2025-01-29,0
+P01117,Pro Lamp 1116,Electronics,Brand_39,2403.27,S0190,2026-10-05,0
+P01118,Eco Watch 1117,Toys,Brand_22,507.76,S0299,2025-12-16,1
+P01119,Premium Mixer 1118,Toys,Brand_44,2175.77,S0084,2024-05-29,1
+P01120,Classic Lamp 1119,Home & Kitchen,Brand_46,778.77,S0225,2025-07-16,0
+P01121,Pro Headphones 1120,Grocery,Brand_19,901.04,S0228,2025-12-28,1
+P01122,Pro Mixer 1121,Home & Kitchen,Brand_85,2035.44,S0120,2024-10-12,0
+P01123,Eco Shirt 1122,Home & Kitchen,Brand_85,1277.82,S0049,2024-09-09,0
+P01124,Classic Headphones 1123,Home & Kitchen,Brand_53,580.35,S0181,2024-12-15,0
+P01125,Eco Lamp 1124,Electronics,Brand_79,2547.04,S0078,2026-04-25,0
+P01126,Smart Mixer 1125,Books,Brand_34,543.55,S0256,2024-09-29,0
+P01127,Eco Cookware 1126,Home & Kitchen,Brand_16,1987.12,S0196,2026-11-14,0
+P01128,Classic Speaker 1127,Sports,Brand_54,1102.99,S0057,2026-03-04,0
+P01129,Premium Mixer 1128,Electronics,Brand_70,1391.95,S0141,2025-01-23,0
+P01130,Classic Shirt 1129,Books,Brand_28,527.53,S0278,2026-02-04,0
+P01131,Compact Cookware 1130,Beauty,Brand_60,9620.82,S0005,2024-06-07,1
+P01132,Classic Bottle 1131,Beauty,Brand_08,1030.68,S0251,2026-03-24,0
+P01133,Premium Bottle 1132,Books,Brand_69,657.57,S0214,2024-02-09,0
+P01134,Classic Watch 1133,Grocery,Brand_32,807.96,S0257,2024-10-27,0
+P01135,Eco Backpack 1134,Grocery,Brand_75,1332.57,S0276,2025-05-17,0
+P01136,Smart Speaker 1135,Fashion,Brand_56,1609.16,S0191,2025-03-25,1
+P01137,Eco Shirt 1136,Grocery,Brand_39,1537.91,S0238,2025-04-20,0
+P01138,Eco Cookware 1137,Sports,Brand_71,1386.72,S0061,2024-11-22,0
+P01139,Smart Watch 1138,Home & Kitchen,Brand_81,607.06,S0129,2024-10-12,0
+P01140,Pro Notebook 1139,Grocery,Brand_70,3599.54,S0171,2025-11-15,0
+P01141,Classic Watch 1140,Grocery,Brand_19,3114.33,S0131,2024-05-01,0
+P01142,Eco Headphones 1141,Grocery,Brand_70,413.84,S0046,2025-05-25,0
+P01143,Compact Shirt 1142,Books,Brand_42,931.97,S0130,2024-10-06,1
+P01144,Compact Shirt 1143,Books,Brand_90,2833.88,S0278,2026-10-16,0
+P01145,Pro Headphones 1144,Books,Brand_81,1202.3,S0119,2024-03-08,0
+P01146,Premium Cookware 1145,Grocery,Brand_57,1972.71,S0094,2026-08-09,1
+P01147,Eco Cookware 1146,Fashion,Brand_24,1998.04,S0074,2025-02-12,1
+P01148,Pro Cookware 1147,Sports,Brand_81,1417.45,S0066,2026-05-30,1
+P01149,Premium Shirt 1148,Electronics,Brand_79,3408.81,S0085,2024-06-22,0
+P01150,Premium Lamp 1149,Electronics,Brand_75,4436.0,S0056,2025-05-02,0
+P01151,Pro Mixer 1150,Books,Brand_45,626.1,S0111,2025-11-14,0
+P01152,Smart Speaker 1151,Grocery,Brand_68,1454.69,S0186,2024-11-17,1
+P01153,Pro Headphones 1152,Beauty,Brand_38,1741.03,S0277,2024-07-28,0
+P01154,Smart Bottle 1153,Electronics,Brand_64,5205.24,S0075,2026-06-22,0
+P01155,Classic Cookware 1154,Grocery,Brand_87,906.88,S0153,2025-03-13,0
+P01156,Smart Shirt 1155,Grocery,Brand_08,4640.01,S0185,2025-05-27,0
+P01157,Classic Backpack 1156,Toys,Brand_21,548.8,S0278,2026-05-22,0
+P01158,Eco Shirt 1157,Electronics,Brand_56,2448.89,S0171,2024-11-22,0
+P01159,Smart Lamp 1158,Beauty,Brand_43,3916.17,S0083,2026-01-04,0
+P01160,Premium Bottle 1159,Home & Kitchen,Brand_39,3555.8,S0006,2024-12-22,0
+P01161,Eco Notebook 1160,Sports,Brand_32,1302.69,S0069,2024-03-30,0
+P01162,Compact Lamp 1161,Toys,Brand_17,1130.22,S0195,2024-04-17,0
+P01163,Smart Mixer 1162,Books,Brand_34,9977.48,S0093,2025-03-02,1
+P01164,Eco Mixer 1163,Home & Kitchen,Brand_43,1076.64,S0029,2026-08-25,0
+P01165,Compact Cookware 1164,Sports,Brand_84,376.47,S0048,2024-04-15,0
+P01166,Compact Cookware 1165,Beauty,Brand_13,1212.18,S0174,2024-05-11,0
+P01167,Pro Cookware 1166,Home & Kitchen,Brand_48,1610.59,S0074,2025-07-20,0
+P01168,Eco Cookware 1167,Books,Brand_47,515.57,S0102,2024-03-21,0
+P01169,Classic Headphones 1168,Electronics,Brand_63,1772.2,S0205,2025-04-26,0
+P01170,Eco Lamp 1169,Sports,Brand_50,327.36,S0174,2024-08-05,0
+P01171,Premium Speaker 1170,Home & Kitchen,Brand_08,596.94,S0067,2024-02-20,0
+P01172,Eco Headphones 1171,Fashion,Brand_36,427.3,S0289,2025-04-15,0
+P01173,Eco Watch 1172,Beauty,Brand_78,1785.4,S0267,2024-10-19,1
+P01174,Pro Headphones 1173,Beauty,Brand_49,1894.67,S0223,2025-08-07,1
+P01175,Pro Lamp 1174,Beauty,Brand_33,446.98,S0089,2025-12-03,0
+P01176,Eco Shirt 1175,Electronics,Brand_23,1070.51,S0149,2026-06-23,0
+P01177,Premium Mixer 1176,Books,Brand_88,2530.48,S0215,2025-10-09,0
+P01178,Compact Watch 1177,Grocery,Brand_63,1255.73,S0229,2026-01-11,1
+P01179,Classic Bottle 1178,Sports,Brand_58,4299.01,S0250,2026-02-14,0
+P01180,Classic Shirt 1179,Books,Brand_45,543.8,S0140,2026-05-19,0
+P01181,Eco Watch 1180,Electronics,Brand_16,748.96,S0252,2026-01-15,1
+P01182,Pro Lamp 1181,Grocery,Brand_45,2724.17,S0092,2026-07-06,0
+P01183,Compact Lamp 1182,Fashion,Brand_10,1137.18,S0067,2025-07-22,0
+P01184,Eco Cookware 1183,Books,Brand_74,590.09,S0268,2024-01-05,0
+P01185,Compact Headphones 1184,Books,Brand_81,741.35,S0013,2026-10-15,0
+P01186,Smart Backpack 1185,Sports,Brand_88,1464.26,S0232,2026-04-05,0
+P01187,Smart Mixer 1186,Grocery,Brand_61,2340.19,S0151,2024-05-04,0
+P01188,Eco Mixer 1187,Grocery,Brand_89,1075.94,S0094,2025-09-26,0
+P01189,Compact Notebook 1188,Electronics,Brand_35,1289.97,S0148,2024-04-25,0
+P01190,Pro Mixer 1189,Books,Brand_61,2626.04,S0094,2024-04-12,1
+P01191,Classic Watch 1190,Grocery,Brand_23,804.67,S0126,2026-08-21,0
+P01192,Classic Mixer 1191,Fashion,Brand_61,1327.84,S0115,2025-04-11,0
+P01193,Classic Backpack 1192,Grocery,Brand_59,699.52,S0114,2025-03-29,1
+P01194,Compact Watch 1193,Books,Brand_68,1288.95,S0282,2026-03-27,1
+P01195,Smart Speaker 1194,Beauty,Brand_45,2167.33,S0185,2026-06-22,0
+P01196,Classic Notebook 1195,Fashion,Brand_88,536.36,S0152,2025-04-07,0
+P01197,Smart Backpack 1196,Grocery,Brand_73,705.54,S0017,2024-09-03,0
+P01198,Premium Headphones 1197,Toys,Brand_29,1893.77,S0111,2024-03-16,1
+P01199,Pro Lamp 1198,Grocery,Brand_19,901.72,S0178,2026-04-07,0
+P01200,Eco Watch 1199,Beauty,Brand_20,2384.54,S0096,2025-07-10,0
