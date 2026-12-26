@@ -366,7 +366,8 @@ Feel free to explore, fork, and adapt the project with proper attribution.
 ## 🖥️ Power BI Dashboard Screenshots
 
 ### 📊 Page 1 – Executive Overview
-![Executive Overview](screenshots/page1-executive-overview.png)
+<img width="759" height="425" alt="Screenshot 2026-12-23 182347" src="https://github.com/user-attachments/assets/18eae554-2954-4438-827a-a0a6dc9b046d" />
+
 
 ### 👥 Page 2 – Customer Segmentation
 ![Customer Segmentation](screenshots/page2-customer-segmentation.png)
