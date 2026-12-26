@@ -363,22 +363,4 @@ Feel free to explore, fork, and adapt the project with proper attribution.
 - E-commerce sales, customer experience, and supply chain analysis
 
 **If you find this project useful, consider giving the repository a ⭐ Star on GitHub.**
-## 🖥️ Power BI Dashboard Screenshots
 
-### 📊 Page 1 – Executive Overview
-[📤 Upload Screenshot](https://github.com/HarrishSelva/Amazon-Analytics-Project/upload/main/screenshots)
-
-### 👥 Page 2 – Customer Segmentation
-[📤 Upload Screenshot](https://github.com/HarrishSelva/Amazon-Analytics-Project/upload/main/screenshots)
-
-### 📦 Page 3 – Products & Sellers
-[📤 Upload Screenshot](https://github.com/HarrishSelva/Amazon-Analytics-Project/upload/main/screenshots)
-
-### ⭐ Page 4 – Reviews & Satisfaction
-[📤 Upload Screenshot](https://github.com/HarrishSelva/Amazon-Analytics-Project/upload/main/screenshots)
-
-### 🔄 Page 5 – Returns & Payments
-[📤 Upload Screenshot](https://github.com/HarrishSelva/Amazon-Analytics-Project/upload/main/screenshots)
-
-### 🚚 Page 6 – Logistics & Delivery
-[📤 Upload Screenshot](https://github.com/HarrishSelva/Amazon-Analytics-Project/upload/main/screenshots)
