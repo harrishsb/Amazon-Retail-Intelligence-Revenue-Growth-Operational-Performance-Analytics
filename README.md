@@ -83,6 +83,7 @@ Marketplace demand generated ₹10.15M in revenue across 2,200 orders. However, 
 - **September Dip:** Revenue declined to ₹6.07L with 129 orders.
 - **Recovery:** October and November showed recovery, generating ₹8.18L and ₹9.66L respectively.
 - **December:** Partial data recorded 97 orders and ₹5.77L.
+<img width="759" height="425" alt="Screenshot 2026-12-23 182347" src="https://github.com/user-attachments/assets/b2bb8f9c-4204-4dec-a25c-a61fe478f335" />
 
 ### 2. Category Revenue & Top Sellers
 
@@ -168,7 +169,7 @@ Marketplace demand generated ₹10.15M in revenue across 2,200 orders. However, 
 | Logistics Provider | On-Time Delivery Rate | Delayed Delivery Rate |
 |---|---:|---:|
 | Amazon-style Logistics | 60.00% | — |
-| Delhivery | 58.60% | — |
+| Delivery | 58.60% | — |
 | BlueDart | 58.29% | — |
 | EcomExpress | 56.82% | 29.26% |
 | IndiaPost | 55.06% | 28.64% |
