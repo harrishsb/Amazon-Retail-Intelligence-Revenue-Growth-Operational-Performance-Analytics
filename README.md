@@ -177,6 +177,30 @@ Marketplace demand generated ₹10.15M in revenue across 2,200 orders. However, 
 **Insight:** Amazon-style Logistics leads on-time delivery performance, while EcomExpress and IndiaPost require further operational evaluation.
 
 ---
+## 🖥️ Power BI Dashboard Screenshots
+
+### 📊 Page 1 – Executive Overview
+<img width="759" height="425" alt="Screenshot 2026-12-23 182347" src="https://github.com/user-attachments/assets/ef53e406-0e39-4298-9370-771cf19d766c" />
+
+
+### 👥 Page 2 – Customer Segmentation
+<img width="759" height="427" alt="Screenshot 2026-12-23 182327" src="https://github.com/user-attachments/assets/49979ca2-5eb3-4ec4-98e4-0f842adfafc7" />
+
+
+### 📦 Page 3 – Products & Sellers
+<img width="764" height="422" alt="Screenshot 2026-12-23 182511" src="https://github.com/user-attachments/assets/db7d3281-cde1-4a5e-bf2e-f390e2776865" />
+
+### ⭐ Page 4 – Reviews & Satisfaction
+<img width="760" height="426" alt="Screenshot 2026-12-23 182540" src="https://github.com/user-attachments/assets/c28e399d-b206-4aab-9adf-ebc6dbfca12c" />
+
+
+### 🔄 Page 5 – Returns & Payments
+<img width="756" height="415" alt="Screenshot 2026-12-23 182616" src="https://github.com/user-attachments/assets/6ca42bdd-0797-42d2-8cb8-ac62db6ad4ed" />
+
+
+### 🚚 Page 6 – Logistics & Delivery
+<img width="760" height="423" alt="Screenshot 2026-12-23 182631" src="https://github.com/user-attachments/assets/36084610-681f-434e-b7b1-a3e37eee8366" />
+
 
 ## 🛠️ Technical Architecture
 
