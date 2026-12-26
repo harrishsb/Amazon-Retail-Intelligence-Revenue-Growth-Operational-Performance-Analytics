@@ -83,7 +83,7 @@ Marketplace demand generated ₹10.15M in revenue across 2,200 orders. However, 
 - **September Dip:** Revenue declined to ₹6.07L with 129 orders.
 - **Recovery:** October and November showed recovery, generating ₹8.18L and ₹9.66L respectively.
 - **December:** Partial data recorded 97 orders and ₹5.77L.
-<img width="759" height="425" alt="Screenshot 2026-12-23 182347" src="https://github.com/user-attachments/assets/b2bb8f9c-4204-4dec-a25c-a61fe478f335" />
+
 
 ### 2. Category Revenue & Top Sellers
 
