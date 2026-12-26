@@ -363,23 +363,4 @@ Feel free to explore, fork, and adapt the project with proper attribution.
 - E-commerce sales, customer experience, and supply chain analysis
 
 **If you find this project useful, consider giving the repository a ⭐ Star on GitHub.**
-## 🖥️ Power BI Dashboard Screenshots
 
-### 📊 Page 1 – Executive Overview
-<img width="759" height="425" alt="Screenshot 2026-12-23 182347" src="https://github.com/user-attachments/assets/18eae554-2954-4438-827a-a0a6dc9b046d" />
-
-
-### 👥 Page 2 – Customer Segmentation
-![Customer Segmentation](screenshots/page2-customer-segmentation.png)
-
-### 📦 Page 3 – Products & Sellers
-![Products & Sellers](screenshots/page3-products-sellers.png)
-
-### ⭐ Page 4 – Reviews & Satisfaction
-![Reviews & Satisfaction](screenshots/page4-reviews-satisfaction.png)
-
-### 🔄 Page 5 – Returns & Payments
-![Returns & Payments](screenshots/page5-returns-payments.png)
-
-### 🚚 Page 6 – Logistics & Delivery
-![Logistics & Delivery](screenshots/page6-logistics-delivery.png)
